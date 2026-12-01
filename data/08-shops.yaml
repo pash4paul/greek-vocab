@@ -316,6 +316,10 @@ words:
     article: το
     ru: евро
     pos: noun
+    cases:
+      nom: [το ευρώ, τα ευρώ]
+      gen: [του ευρώ, των ευρώ]
+      acc: [το ευρώ, τα ευρώ]
     irregular: true
     note: не склоняется
     example: Ο καφές κάνει τρία ευρώ.

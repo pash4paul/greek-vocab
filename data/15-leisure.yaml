@@ -43,6 +43,10 @@ words:
     article: η
     ru: джаз
     pos: noun
+    cases:
+      nom: [η τζαζ, ~]
+      gen: [της τζαζ, ~]
+      acc: [την τζαζ, ~]
     irregular: true
     example: Μου αρέσει η τζαζ.
     exampleRu: Мне нравится джаз.
@@ -51,6 +55,10 @@ words:
     article: το
     ru: рок
     pos: noun
+    cases:
+      nom: [το ροκ, ~]
+      gen: [του ροκ, ~]
+      acc: [το ροκ, ~]
     irregular: true
     example: Ακούει ροκ μουσική.
     exampleRu: Он слушает рок.
@@ -94,6 +102,10 @@ words:
     article: το
     ru: кино
     pos: noun
+    cases:
+      nom: [το σινεμά, τα σινεμά]
+      gen: [του σινεμά, των σινεμά]
+      acc: [το σινεμά, τα σινεμά]
     irregular: true
     example: Πάμε σινεμά το Σάββατο;
     exampleRu: Пойдём в кино в субботу?
@@ -123,6 +135,10 @@ words:
     article: το
     ru: свидание, приём (по записи)
     pos: noun
+    cases:
+      nom: [το ραντεβού, τα ραντεβού]
+      gen: [του ραντεβού, των ραντεβού]
+      acc: [το ραντεβού, τα ραντεβού]
     irregular: true
     note: назначено заранее и на двоих — врач, парикмахер, свидание. Встреча вообще — η συνάντηση
     example: Έχω ραντεβού με τον γιατρό στις πέντε.
@@ -202,6 +218,10 @@ words:
     article: το
     ru: спорт
     pos: noun
+    cases:
+      nom: [το σπορ, τα σπορ]
+      gen: [του σπορ, των σπορ]
+      acc: [το σπορ, τα σπορ]
     irregular: true
     example: Ποιο σπορ σου αρέσει;
     exampleRu: Какой спорт тебе нравится?
@@ -224,6 +244,10 @@ words:
     article: το
     ru: баскетбол
     pos: noun
+    cases:
+      nom: [το μπάσκετ, ~]
+      gen: [του μπάσκετ, ~]
+      acc: [το μπάσκετ, ~]
     irregular: true
     example: Παίζω μπάσκετ με τους φίλους μου.
     exampleRu: Я играю в баскетбол с друзьями.
@@ -232,6 +256,10 @@ words:
     article: το
     ru: волейбол
     pos: noun
+    cases:
+      nom: [το βόλεϊ, ~]
+      gen: [του βόλεϊ, ~]
+      acc: [το βόλεϊ, ~]
     irregular: true
     example: Το βόλεϊ παίζεται στην παραλία.
     exampleRu: В волейбол играют на пляже.
@@ -240,6 +268,10 @@ words:
     article: το
     ru: теннис
     pos: noun
+    cases:
+      nom: [το τένις, ~]
+      gen: [του τένις, ~]
+      acc: [το τένις, ~]
     irregular: true
     example: Παίζει τένις πολύ καλά.
     exampleRu: Он очень хорошо играет в теннис.
@@ -262,6 +294,10 @@ words:
     article: το
     ru: бридж
     pos: noun
+    cases:
+      nom: [το μπριτζ, ~]
+      gen: [του μπριτζ, ~]
+      acc: [το μπριτζ, ~]
     irregular: true
     example: Το μπριτζ είναι δύσκολο παιχνίδι.
     exampleRu: Бридж — сложная игра.
@@ -277,6 +313,10 @@ words:
     article: το
     ru: сёрфинг
     pos: noun
+    cases:
+      nom: [το σέρφινγκ, ~]
+      gen: [του σέρφινγκ, ~]
+      acc: [το σέρφινγκ, ~]
     irregular: true
     example: Κάνει σέρφινγκ στην Κρήτη.
     exampleRu: Он занимается сёрфингом на Крите.
@@ -285,6 +325,10 @@ words:
     article: το
     ru: рафтинг
     pos: noun
+    cases:
+      nom: [το ράφτινγκ, ~]
+      gen: [του ράφτινγκ, ~]
+      acc: [το ράφτινγκ, ~]
     irregular: true
     example: Πήγαμε ράφτινγκ στο ποτάμι.
     exampleRu: Мы ходили на рафтинг по реке.
@@ -293,6 +337,10 @@ words:
     article: το
     ru: каяк
     pos: noun
+    cases:
+      nom: [το καγιάκ, τα καγιάκ]
+      gen: [του καγιάκ, των καγιάκ]
+      acc: [το καγιάκ, τα καγιάκ]
     irregular: true
     example: Κάνουμε καγιάκ στη θάλασσα.
     exampleRu: Мы катаемся на каяке по морю.
@@ -308,6 +356,10 @@ words:
     article: το
     ru: мотокросс
     pos: noun
+    cases:
+      nom: [το μοτοκρός, ~]
+      gen: [του μοτοκρός, ~]
+      acc: [το μοτοκρός, ~]
     irregular: true
     example: Το μοτοκρός είναι επικίνδυνο.
     exampleRu: Мотокросс опасен.
@@ -499,3 +551,75 @@ words:
       acc: [το φιλμ, τα φιλμ]
     forms:
       plural: φιλμ
+
+  - el: ορχήστρα
+    article: η
+    ru: оркестр
+    pos: noun
+    example: Η ορχήστρα παίζει κλασική μουσική.
+    exampleRu: Оркестр играет классическую музыку.
+
+  - el: συγκρότημα
+    article: το
+    ru: ансамбль, группа (музыкальная)
+    pos: noun
+    example: Ποιο είναι το αγαπημένο σου συγκρότημα;
+    exampleRu: Какая твоя любимая группа?
+
+  - el: κλαρινέτο
+    article: το
+    ru: кларнет
+    pos: noun
+    example: Το κλαρινέτο ακούγεται σε πολλά ελληνικά τραγούδια.
+    exampleRu: Кларнет звучит во многих греческих песнях.
+
+  - el: σαξόφωνο
+    article: το
+    ru: саксофон
+    pos: noun
+    example: Παίζει σαξόφωνο σε ένα μπαρ.
+    exampleRu: Он играет на саксофоне в баре.
+
+  - el: μπαρ
+    article: το
+    cases:
+      nom: [το μπαρ, τα μπαρ]
+      gen: [του μπαρ, των μπαρ]
+      acc: [το μπαρ, τα μπαρ]
+    ru: бар
+    pos: noun
+    note: "несклоняемое"
+    example: Πάμε σε ένα μπαρ απόψε;
+    exampleRu: Пойдём сегодня вечером в бар?
+
+  - el: γλυπτό
+    article: το
+    ru: скульптура
+    pos: noun
+    example: Στο μουσείο υπάρχουν αρχαία γλυπτά.
+    exampleRu: В музее есть древние скульптуры.
+
+  - el: εικόνα
+    article: η
+    ru: изображение, картинка; икона
+    pos: noun
+    example: Το βιβλίο έχει πολλές εικόνες.
+    exampleRu: В книге много картинок.
+
+  - el: ποίημα
+    article: το
+    ru: стихотворение
+    pos: noun
+    example: Διαβάζω ένα ποίημα του Καβάφη.
+    exampleRu: Я читаю стихотворение Кавафиса.
+
+  - el: ραψωδία
+    article: η
+    ru: рапсодия, песнь (поэмы)
+    pos: noun
+    note: "«Илиада» и «Одиссея» делятся на 24 ραψωδίες"
+
+  - el: ωδή
+    article: η
+    ru: ода
+    pos: noun

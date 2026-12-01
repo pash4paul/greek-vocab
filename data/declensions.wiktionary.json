@@ -1,6 +1,6 @@
 {
   "source": "el.wiktionary.org",
-  "fetchedWords": 142,
+  "fetchedWords": 161,
   "cells": {
     "fili:noun": {
       "gen": [
@@ -1004,6 +1004,164 @@
       "gen": [
         null,
         "των περιπετειών"
+      ]
+    },
+    "veranta:noun": {
+      "gen": [
+        null,
+        "των βεραντών"
+      ]
+    },
+    "thermosifonas:noun": {
+      "gen": [
+        null,
+        "των θερμοσιφώνων"
+      ]
+    },
+    "geitonas:noun": {
+      "gen": [
+        null,
+        "των γειτόνων"
+      ]
+    },
+    "iroas:noun": {
+      "gen": [
+        null,
+        "των ηρώων"
+      ]
+    },
+    "orchistra:noun": {
+      "gen": [
+        null,
+        "των ορχηστρών"
+      ]
+    },
+    "eikona:noun": {
+      "gen": [
+        null,
+        "των εικόνων"
+      ]
+    },
+    "rapsodia:noun": {
+      "gen": [
+        null,
+        "των ραψωδιών"
+      ]
+    },
+    "athina:noun": {
+      "gen": [
+        null,
+        "των Αθηνών"
+      ]
+    },
+    "italia:noun": {
+      "gen": [
+        null,
+        "των Ιταλιών"
+      ]
+    },
+    "myti:noun": {
+      "nom": [
+        null,
+        "οι μύτες"
+      ],
+      "acc": [
+        null,
+        "τις μύτες"
+      ],
+      "voc": [
+        null,
+        "μύτες"
+      ]
+    },
+    "thermokrasia:noun": {
+      "gen": [
+        null,
+        "των θερμοκρασιών"
+      ]
+    },
+    "ygrasia:noun": {
+      "gen": [
+        null,
+        "των υγρασιών"
+      ]
+    },
+    "liakada:noun": {
+      "gen": [
+        null,
+        "των λιακάδων"
+      ]
+    },
+    "omichli:noun": {
+      "nom": [
+        null,
+        "οι ομίχλες"
+      ],
+      "gen": [
+        null,
+        "των ομιχλών"
+      ],
+      "acc": [
+        null,
+        "τις ομίχλες"
+      ],
+      "voc": [
+        null,
+        "ομίχλες"
+      ]
+    },
+    "omprela:noun": {
+      "gen": [
+        null,
+        "των ομπρελών"
+      ]
+    },
+    "lixi:noun": {
+      "nom": [
+        null,
+        "οι λήξεις"
+      ],
+      "gen": [
+        null,
+        "των λήξεων"
+      ],
+      "acc": [
+        null,
+        "τις λήξεις"
+      ],
+      "voc": [
+        null,
+        "λήξεις"
+      ]
+    },
+    "pliroforia:noun": {
+      "gen": [
+        null,
+        "των πληροφοριών"
+      ]
+    },
+    "paroimia:noun": {
+      "gen": [
+        null,
+        "των παροιμιών"
+      ]
+    },
+    "vlavi:noun": {
+      "nom": [
+        null,
+        "οι βλάβες"
+      ],
+      "gen": [
+        null,
+        "των βλαβών"
+      ],
+      "acc": [
+        null,
+        "τις βλάβες"
+      ],
+      "voc": [
+        null,
+        "βλάβες"
       ]
     }
   }
