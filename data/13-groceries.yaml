@@ -101,6 +101,10 @@ words:
     article: το
     ru: ветчина
     pos: noun
+    cases:
+      nom: [το ζαμπόν, ~]
+      gen: [του ζαμπόν, ~]
+      acc: [το ζαμπόν, ~]
     irregular: true
     note: заимствование, не склоняется
     example: Το τοστ έχει ζαμπόν και τυρί.
@@ -161,6 +165,10 @@ words:
     article: το
     ru: тост, гренка
     pos: noun
+    cases:
+      nom: [το τοστ, τα τοστ]
+      gen: [του τοστ, των τοστ]
+      acc: [το τοστ, τα τοστ]
     irregular: true
     example: Το τοστ είναι ζεστό.
     exampleRu: Тост горячий.
@@ -353,6 +361,10 @@ words:
     article: το
     ru: шампунь
     pos: noun
+    cases:
+      nom: [το σαμπουάν, τα σαμπουάν]
+      gen: [του σαμπουάν, των σαμπουάν]
+      acc: [το σαμπουάν, τα σαμπουάν]
     irregular: true
     example: Τελείωσε το σαμπουάν.
     exampleRu: Шампунь закончился.
