@@ -142,3 +142,16 @@ words:
     pos: noun
     example: Η τούρτα έχει δέκα κεριά.
     exampleRu: На торте десять свечей.
+
+  - el: Πάσχα
+    article: το
+    ru: Пасха
+    pos: noun
+    irregular: true
+    note: не склоняется — меняется только артикль
+    cases:
+      nom: [το Πάσχα, ~]
+      gen: [του Πάσχα, ~]
+      acc: [το Πάσχα, ~]
+    example: Το Πάσχα πάμε στο χωριό.
+    exampleRu: На Пасху мы едем в деревню.

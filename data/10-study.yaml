@@ -329,3 +329,18 @@ words:
     pos: noun
     example: Κάνω μεταπτυχιακό στην πληροφορική.
     exampleRu: Я учусь в магистратуре по информатике.
+
+  - el: ερώτηση
+    article: η
+    ru: вопрос
+    pos: noun
+    irregular: true
+    note: "тип на -εις: οι ερωτήσεις"
+    cases:
+      nom: [~, οι ερωτήσεις]
+      gen: [~, των ερωτήσεων]
+      acc: [~, τις ερωτήσεις]
+    forms:
+      plural: ερωτήσεις
+    example: Έχω μια ερώτηση.
+    exampleRu: У меня есть вопрос.

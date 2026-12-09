@@ -1,6 +1,6 @@
 {
   "source": "el.wiktionary.org",
-  "fetchedWords": 161,
+  "fetchedWords": 167,
   "cells": {
     "fili:noun": {
       "gen": [
@@ -1162,6 +1162,42 @@
       "voc": [
         null,
         "βλάβες"
+      ]
+    },
+    "leitoyrgia:noun": {
+      "gen": [
+        null,
+        "των λειτουργιών"
+      ]
+    },
+    "koilada:noun": {
+      "gen": [
+        null,
+        "των κοιλάδων"
+      ]
+    },
+    "motosykleta:noun": {
+      "gen": [
+        null,
+        "των μοτοσυκλετών"
+      ]
+    },
+    "varka:noun": {
+      "gen": [
+        null,
+        "των βαρκών"
+      ]
+    },
+    "afetiria:noun": {
+      "gen": [
+        null,
+        "των αφετηριών"
+      ]
+    },
+    "parthenonas:noun": {
+      "gen": [
+        null,
+        "των Παρθενώνων"
       ]
     }
   }
