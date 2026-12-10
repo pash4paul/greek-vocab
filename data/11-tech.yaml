@@ -253,6 +253,7 @@ words:
     irregular: true
     forms:
       aorist: βγήκα
+      future: βγω
     note: "Αόριστος βγήκα"
     example: Βγαίνω από το σπίτι στις οκτώ.
     exampleRu: Я выхожу из дома в восемь.
@@ -264,6 +265,7 @@ words:
     irregular: true
     forms:
       aorist: μπήκα
+      future: μπω
     note: "Αόριστος μπήκα"
     example: Μπαίνω στο λεωφορείο.
     exampleRu: Я вхожу в автобус.

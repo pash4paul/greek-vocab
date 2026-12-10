@@ -9,7 +9,7 @@ import { parse } from 'yaml';
 import { slugify, normalize } from '../src/lib/greek.mjs';
 import {
   ARTICLES as CASE_ARTICLES, adjectiveForms, conjugatePresent, declineNoun,
-  feminineAccusativeArticle, imperfectForm, pastPersons,
+  feminineAccusativeArticle, futurePersons, imperfectForm, pastPersons, simpleFuture,
 } from './morphology.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -148,7 +148,7 @@ function buildWord(file, topic, lesson, raw, index) {
     forms.gender = f.gender.map((x) => String(x).trim());
   }
   if (f.past) forms.past = String(f.past).trim();
-  for (const key of Object.keys(PAST_TENSES)) {
+  for (const key of [...Object.keys(PAST_TENSES), 'future']) {
     if (f[key] == null) continue;
     if (Array.isArray(f[key])) {
       if (f[key].length !== 6) {
@@ -249,7 +249,8 @@ function applyMorphology(file, el, stem, display, pos, article, forms, irregular
     else if (!forms.present && !irregular) {
       warn(file, el, `спряжение не выведено: ${r.skip}`);
     }
-    if (forms.present) forms.future = forms.present.map((p) => `θα ${p}`);
+    // Εξακολουθητικός μέλλοντας — «θα» плюс настоящее, тут выводить нечего.
+    if (forms.present) forms.futureCont = forms.present.map((p) => `θα ${p}`);
 
     // Παρατατικός сверяется с правилом по 1 л. ед. ч.; полный список из шести
     // лиц пишется только у исключений и берётся как есть.
@@ -271,6 +272,34 @@ function applyMorphology(file, el, stem, display, pos, article, forms, irregular
     // (γράφω → έγραψα, παίζω → έπαιξα, αγοράζω → αγόρασα), а это и есть
     // то, что учат. Он всегда вписывается руками.
     if (!forms.aorist) noAorist.push(el);
+
+    // Στιγμιαίος μέλλοντας строится от аориста (άρχισα → θα αρχίσω) и
+    // сверяется с правилом, как παρατατικός. Сильные аористы (είδα → δω,
+    // πήγα → πάω) пишутся руками: forms.future, 1 л. ед. ч. или 6 лиц.
+    const aorist1 = [forms.aorist].flat()[0];
+    const fut = aorist1 ? simpleFuture(aorist1, el) : { skip: 'нет аориста' };
+    const manualFut = [forms.future].flat()[0]?.replace(/^θα\s+/, '');
+    if (fut.form && !manualFut) {
+      forms.future = fut.form;
+      derived.verb++;
+    } else if (fut.form && manualFut !== fut.form && !irregular) {
+      mismatches.push(
+        `${file} [${el}]: future — по правилу «θα ${fut.form}», в файле «θα ${manualFut}». ` +
+        'Опечатка? Если слово неправильное, добавь irregular: true',
+      );
+    } else if (!fut.form && !manualFut && aorist1) {
+      warn(file, el, `στιγμιαίος μέλλοντας не выведен: ${fut.skip} — впиши forms.future`);
+    }
+    if (typeof forms.future === 'string') {
+      const p = futurePersons(forms.future);
+      if (p.skip) {
+        err(file, el, `forms.future «${forms.future}»: ${p.skip}`);
+        delete forms.future;
+      } else {
+        forms.future = p.forms;
+      }
+    }
+    if (forms.future) forms.future = forms.future.map((x) => (x.startsWith('θα ') ? x : `θα ${x}`));
 
     for (const key of Object.keys(PAST_TENSES)) {
       if (typeof forms[key] !== 'string') continue;

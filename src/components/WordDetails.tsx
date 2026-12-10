@@ -45,7 +45,8 @@ const PERSONS = ['εγώ', 'εσύ', 'αυτός', 'εμείς', 'εσείς', '
 const TENSES = [
   ['imperfect', 'παρατατικός'],
   ['aorist', 'αόριστος'],
-  ['future', 'μέλλοντας'],
+  ['futureCont', 'μέλλ. εξακολ.'],
+  ['future', 'μέλλ. στιγμ.'],
 ] as const;
 
 /**
@@ -68,10 +69,13 @@ function Tenses({ word, expanded }: { word: Word; expanded: boolean }) {
     );
   }
 
-  const past = TENSES.filter(([k]) => k !== 'future' && f[k]?.length);
+  // Будущее в таблицу не идёт: третий столбец не влезает в экран телефона.
+  // Στιγμιαίος у неправильных показан по лицам строкой ниже — у сильных
+  // глаголов исключение как раз там: θα πάω → θα πάμε.
+  const past = TENSES.filter(([k]) => (k === 'imperfect' || k === 'aorist') && f[k]?.length);
   return (
     <>
-      {present.map(([k, label]) => (
+      {present.filter(([k]) => !(word.irregular && k === 'future')).map(([k, label]) => (
         <p key={k} className="form-line">
           <span className="form-label">{label}</span>
           <span className="greek-sm">{f[k]![0]}</span>
@@ -94,6 +98,14 @@ function Tenses({ word, expanded }: { word: Word; expanded: boolean }) {
             ))}
           </tbody>
         </table>
+      )}
+      {word.irregular && f.future && (
+        <p className="form-line">
+          <span className="form-label">μέλλ. στιγμ.</span>
+          <span className="greek-sm">
+            θα {f.future.map((x) => x.replace(/^θα /, '')).join(' · ')}
+          </span>
+        </p>
       )}
     </>
   );
