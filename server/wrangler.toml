@@ -1,0 +1,11 @@
+# Сервер синхронизации прогресса. Выкладывается командой `npm run server:deploy`
+# из корня проекта: она же создаёт базу и ключ, если их ещё нет.
+name = "greek-vocab-sync"
+main = "src/worker.ts"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "greek-vocab"
+# Проставляется при первой выкладке (server/deploy.mjs).
+database_id = "ef388f19-d17d-4844-bde2-3be425e201fa"

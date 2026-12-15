@@ -1,8 +1,10 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import deckJson from './generated/deck.json';
 import type { CardKind, Deck, Progress, Word } from './types.ts';
 import { CARD_KINDS, cardKey } from './types.ts';
 import { flushNow, loadProgress, saveProgress } from './lib/storage.ts';
+import { applyItems, type Item } from './lib/merge.ts';
+import { forgetSyncHistory, requestSync, startSync } from './lib/sync.ts';
 import { Rating, grade, makeScheduler, newCard } from './lib/scheduler.ts';
 import { buildSession, dayKey, emptyDay, type SessionPlan } from './lib/session.ts';
 import { installUnlockHandler, waitForVoices } from './lib/tts.ts';
@@ -46,7 +48,27 @@ export default function App() {
       saveProgress(next);
       return next;
     });
+    requestSync();
   }, []);
+
+  // Синхронизация с сервером, если она подключена в настройках.
+  // Прогресс читается через ссылку: обмен асинхронный и должен видеть
+  // последние ответы, а не те, что были на момент запуска эффекта.
+  const progressRef = useRef(progress);
+  progressRef.current = progress;
+  const loaded = progress !== null;
+  useEffect(() => {
+    if (!loaded) return;
+    return startSync({
+      getProgress: () => progressRef.current,
+      apply: (items: Item[]) => setProgress((prev) => {
+        if (!prev) return prev;
+        const next = applyItems(prev, items);
+        if (next !== prev) saveProgress(next);
+        return next;
+      }),
+    });
+  }, [loaded]);
 
   const handleAnswer = useCallback(
     (word: Word, kind: CardKind, rating: Rating, ms: number) => {
@@ -133,8 +155,8 @@ export default function App() {
             deck={deck}
             progress={progress}
             tts={tts}
-            onChange={(settings) => update((p) => ({ ...p, settings }))}
-            onReplace={(p) => { setProgress(p); void flushNow(p); }}
+            onChange={(settings) => update((p) => ({ ...p, settings, settingsAt: new Date().toISOString() }))}
+            onReplace={(p) => { setProgress(p); void flushNow(p).then(forgetSyncHistory); }}
           />
         )}
       </main>

@@ -158,6 +158,8 @@ export interface Progress {
   reviews: ReviewEntry[];
   days: Record<string, DayStats>;
   settings: Settings;
+  /** ISO-время последней правки настроек: при синхронизации побеждает более поздняя */
+  settingsAt?: string;
   /** ISO-дата последней сессии — для стрика */
   lastStudied?: string;
 }

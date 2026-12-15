@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useRef, useState, useSyncExternalStore } from 'react';
 import type { CardKind, Deck, GrammCase, Progress, Settings } from '../types.ts';
 import { CARD_KINDS, CASES, CASE_LABEL, KIND_LABEL } from '../types.ts';
 import { emptyProgress, exportProgress, importProgress } from '../lib/storage.ts';
@@ -6,6 +6,9 @@ import {
   allVoices, getGreekVoice, getRecentEvents, greekVoices, speak, supported,
 } from '../lib/tts.ts';
 import { buildTime, checkForUpdate, type UpdateCheck } from '../lib/pwa.ts';
+import {
+  connect, disconnect, getSyncStatus, requestSync, resetRemote, subscribeSync, type SyncStatus,
+} from '../lib/sync.ts';
 
 interface Props {
   deck: Deck;
@@ -100,8 +103,20 @@ export function SettingsView({ deck, progress, tts, onChange, onReplace }: Props
     }
   };
 
-  const doReset = () => {
-    if (!confirm('Удалить весь прогресс? Это необратимо. Сначала лучше сделать экспорт.')) return;
+  const doReset = async () => {
+    const synced = getSyncStatus().kind !== 'off';
+    if (!confirm(synced
+      ? 'Удалить весь прогресс — здесь и на сервере? Это необратимо. Сначала лучше сделать экспорт.'
+      : 'Удалить весь прогресс? Это необратимо. Сначала лучше сделать экспорт.')) return;
+    if (synced) {
+      // Без сервера сброс бессмыслен: следующий обмен вернул бы всё обратно.
+      try {
+        await resetRemote();
+      } catch (e) {
+        setMsg(`Не сброшено: ${(e as Error).message}`);
+        return;
+      }
+    }
     onReplace(emptyProgress());
     setMsg('Прогресс сброшен');
   };
@@ -250,11 +265,17 @@ export function SettingsView({ deck, progress, tts, onChange, onReplace }: Props
       </section>
 
       <section>
+        <h3>Синхронизация</h3>
+        <SyncPanel />
+      </section>
+
+      <section>
         <h3>Данные</h3>
         <p className="muted small">
-          Прогресс лежит только в этом браузере — на сервер ничего не уходит.
-          Делай копию время от времени, ею же прогресс переносится
-          на другое устройство.
+          Прогресс хранится в этом браузере. Без синхронизации — только здесь:
+          делай копию время от времени, ею же прогресс переносится
+          на другое устройство. Загрузка копии при включённой синхронизации
+          сливается с сервером: по каждой карточке остаётся более свежая версия.
         </p>
 
         <p className="muted small">
@@ -289,7 +310,7 @@ export function SettingsView({ deck, progress, tts, onChange, onReplace }: Props
         <div className="btn-row" style={{ marginTop: 12 }}>
           <button className="btn" onClick={doExport}>Файл</button>
           <button className="btn" onClick={() => fileRef.current?.click()}>Из файла</button>
-          <button className="btn danger" onClick={doReset}>Сбросить</button>
+          <button className="btn danger" onClick={() => void doReset()}>Сбросить</button>
         </div>
         <input
           ref={fileRef}
@@ -313,6 +334,96 @@ export function SettingsView({ deck, progress, tts, onChange, onReplace }: Props
         <Version />
       </section>
     </div>
+  );
+}
+
+function ago(iso?: string): string {
+  if (!iso) return 'ещё не было';
+  const min = Math.round((Date.now() - new Date(iso).getTime()) / 60_000);
+  if (min < 1) return 'только что';
+  if (min < 60) return `${min} мин назад`;
+  return new Date(iso).toLocaleString('ru-RU', {
+    day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit',
+  });
+}
+
+function syncLine(s: SyncStatus): string {
+  switch (s.kind) {
+    case 'off': return '';
+    case 'syncing': return 'обмен идёт…';
+    case 'idle': return `✓ последний обмен: ${ago(s.at)}`;
+    case 'error': return `✗ ${s.error} · последний удачный: ${ago(s.at)}`;
+  }
+}
+
+/**
+ * Подключение к серверу синхронизации (server/). Код — адрес и ключ одной
+ * строкой; его печатает `npm run server:deploy`, он же лежит в .env.local.
+ */
+function SyncPanel() {
+  const status = useSyncExternalStore(subscribeSync, getSyncStatus);
+  const [code, setCode] = useState('');
+  const [msg, setMsg] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+
+  const doConnect = async () => {
+    setBusy(true);
+    setMsg('проверяю код…');
+    try {
+      await connect(code);
+      setCode('');
+      setMsg(null);
+    } catch (e) {
+      setMsg(`✗ ${(e as Error).message}`);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const doDisconnect = async () => {
+    if (!confirm('Отключить синхронизацию на этом устройстве? Прогресс здесь и на сервере останется.')) return;
+    await disconnect();
+  };
+
+  if (status.kind === 'off') {
+    return (
+      <>
+        <p className="muted small">
+          Прогресс сам переезжает между устройствами через сервер. Вставь код
+          подключения — один раз на каждом устройстве. Без сети приложение
+          работает как обычно и догонит сервер, когда сеть появится.
+        </p>
+        <div className="paste-box">
+          <input
+            className="paste-area"
+            type="password"
+            autoComplete="off"
+            value={code}
+            onChange={(e) => setCode(e.target.value)}
+            placeholder="https://…workers.dev/#ключ"
+          />
+          <div className="btn-row">
+            <button className="btn primary" onClick={() => void doConnect()} disabled={busy || !code.trim()}>
+              Подключить
+            </button>
+          </div>
+        </div>
+        {msg && <p className="msg">{msg}</p>}
+      </>
+    );
+  }
+
+  return (
+    <>
+      <p className="muted small">Прогресс синхронизируется с сервером.</p>
+      <p className="msg">{syncLine(status)}</p>
+      <div className="btn-row">
+        <button className="btn" onClick={() => requestSync(0)} disabled={status.kind === 'syncing'}>
+          Синхронизировать сейчас
+        </button>
+        <button className="btn" onClick={() => void doDisconnect()}>Отключить</button>
+      </div>
+    </>
   );
 }
 

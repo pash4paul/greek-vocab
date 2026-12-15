@@ -9,3 +9,4 @@ tsconfig.tsbuildinfo
 *.local
 .cache
 .playwright-mcp
+backups
