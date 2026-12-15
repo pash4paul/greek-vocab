@@ -216,3 +216,23 @@ words:
     pos: noun
     example: Μου δίνεις τη συνταγή;
     exampleRu: Дашь мне рецепт?
+
+  - el: πίτσα
+    article: η
+    ru: пицца
+    pos: noun
+    example: Παραγγέλνουμε μια πίτσα;
+    exampleRu: Закажем пиццу?
+
+  - el: λικέρ
+    article: το
+    ru: ликёр
+    pos: noun
+    irregular: true
+    note: заимствование, не склоняется — меняется только артикль
+    cases:
+      nom: [το λικέρ, τα λικέρ]
+      gen: [του λικέρ, των λικέρ]
+      acc: [το λικέρ, τα λικέρ]
+    forms:
+      plural: λικέρ

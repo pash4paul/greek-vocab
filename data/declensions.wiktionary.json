@@ -1,6 +1,6 @@
 {
   "source": "el.wiktionary.org",
-  "fetchedWords": 167,
+  "fetchedWords": 171,
   "cells": {
     "fili:noun": {
       "gen": [
@@ -1198,6 +1198,42 @@
       "gen": [
         null,
         "των Παρθενώνων"
+      ]
+    },
+    "koyrtina:noun": {
+      "gen": [
+        null,
+        "των κουρτινών"
+      ]
+    },
+    "pyli:noun": {
+      "nom": [
+        null,
+        "οι πύλες"
+      ],
+      "gen": [
+        null,
+        "των πυλών"
+      ],
+      "acc": [
+        null,
+        "τις πύλες"
+      ],
+      "voc": [
+        null,
+        "πύλες"
+      ]
+    },
+    "omonoia:noun": {
+      "gen": [
+        null,
+        "των Ομονοιών"
+      ]
+    },
+    "toichografia:noun": {
+      "gen": [
+        null,
+        "των τοιχογραφιών"
       ]
     }
   }
