@@ -5,7 +5,7 @@
 import {
   adjectiveForms, conjugatePresent, countSyllables, declineNoun,
   feminineAccusativeArticle, fixAccentPosition, imperfectForm, pastPersons, pluralForm,
-  shiftAccentForward, simpleFuture, futurePersons,
+  shiftAccentForward, simpleFuture, futurePersons, withoutPlural,
 } from './morphology.mjs';
 
 let failed = 0;
@@ -305,6 +305,20 @@ for (const [art, w] of [['το', 'μάθημα'], ['ο', 'άντρας'], ['ο',
       eq(String(n), '1', `${w} ${c}: «${form}» — тоносов ${n}`);
     }
   }
+}
+
+console.log('number: singular — у названий множественного нет');
+{
+  // Правило склоняет по окончанию и строит «οι Παρθενώνες» — по записи
+  // не видно, что это название. Пометка в словаре должна это убрать.
+  const full = declineNoun('Παρθενώνας', 'ο').table;
+  eq(full.nom[1], 'Παρθενώνες', 'без пометки правило строит множественное');
+  const t = withoutPlural(full);
+  for (const c of ['nom', 'gen', 'acc', 'voc']) {
+    eq(String(t[c][1]), 'null', `Παρθενώνας ${c}: множественного нет`);
+    eq(t[c][0], full[c][0], `Παρθενώνας ${c}: единственное не тронуто`);
+  }
+  eq(String(full.nom[1]), 'Παρθενώνες', 'исходная таблица не изменилась');
 }
 
 console.log(`\n${passed} проверок пройдено, ${failed} провалено`);

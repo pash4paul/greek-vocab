@@ -56,6 +56,8 @@ export interface Word {
   pos: Pos;
   forms?: WordForms;
   declension?: Declension;
+  /** Множественного числа у слова нет (названия): столбец мн. ч. пуст намеренно */
+  number?: 'singular';
   /** Формы не подчиняются регулярным правилам — задавались вручную */
   irregular?: boolean;
   example?: string;

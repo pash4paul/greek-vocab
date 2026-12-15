@@ -100,6 +100,23 @@ const onlyGen = {
 eq(drillableCells(onlyGen, CASES).length > 0, 'true', 'с родительным клетка есть');
 eq(drillableCells(onlyGen, withoutGen).length, 0, 'без родительного клеток не остаётся');
 
+console.log('У названий множественное не спрашивается');
+// number: singular оставляет столбец мн. ч. пустым — вопроса вроде
+// «родительный мн. ч. от ο Παρθενώνας» быть не должно.
+const name = {
+  ...noun, id: 'parthenonas:noun', el: 'Παρθενώνας', article: 'ο', display: 'ο Παρθενώνας',
+  ru: 'Парфенон', number: 'singular',
+  declension: {
+    nom: ['ο Παρθενώνας', null],
+    gen: ['του Παρθενώνα', null],
+    acc: ['τον Παρθενώνα', null],
+    voc: ['Παρθενώνα', null],
+  },
+};
+const nameCells = drillableCells(name, CASES);
+eq(nameCells.length > 0, 'true', 'единственное число спрашивается');
+eq(nameCells.some((cell) => cell.number === 1), 'false', 'множественного среди вопросов нет');
+
 // Карточка могла быть создана, когда падеж был включён. Она не должна всплывать
 // в сессии пустым вопросом — её надо просто не показывать.
 const stale = (wordId) => ({

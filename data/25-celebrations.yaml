@@ -147,6 +147,7 @@ words:
     article: το
     ru: Пасха
     pos: noun
+    number: singular
     irregular: true
     note: не склоняется — меняется только артикль
     cases:

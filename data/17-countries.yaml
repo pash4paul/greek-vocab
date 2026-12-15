@@ -7,6 +7,7 @@ words:
     article: η
     ru: Греция
     pos: noun
+    number: singular
     example: Η Ελλάδα είναι μια όμορφη χώρα.
     exampleRu: Греция — красивая страна.
 
@@ -14,6 +15,7 @@ words:
     article: η
     ru: Россия
     pos: noun
+    number: singular
     example: Η Ρωσία είναι πολύ μεγάλη χώρα.
     exampleRu: Россия — очень большая страна.
 
@@ -21,6 +23,7 @@ words:
     article: η
     ru: Украина
     pos: noun
+    number: singular
     example: Η Ουκρανία έχει μεγάλα ποτάμια.
     exampleRu: В Украине большие реки.
 
@@ -28,6 +31,7 @@ words:
     article: η
     ru: Англия
     pos: noun
+    number: singular
     example: Η Αγγλία έχει πολλή βροχή.
     exampleRu: В Англии много дождей.
 
@@ -35,6 +39,7 @@ words:
     article: η
     ru: Франция
     pos: noun
+    number: singular
     example: Η Γαλλία είναι διάσημη για το κρασί.
     exampleRu: Франция знаменита вином.
 
@@ -42,6 +47,7 @@ words:
     article: η
     ru: Албания
     pos: noun
+    number: singular
     example: Η Αλβανία συνορεύει με την Ελλάδα.
     exampleRu: Албания граничит с Грецией.
 
@@ -49,6 +55,7 @@ words:
     article: η
     ru: Турция
     pos: noun
+    number: singular
     example: Πάμε διακοπές στην Τουρκία.
     exampleRu: Мы едем в отпуск в Турцию.
 
@@ -56,6 +63,7 @@ words:
     article: το
     ru: Бельгия
     pos: noun
+    number: singular
     example: Το Βέλγιο έχει δύο γλώσσες.
     exampleRu: В Бельгии два языка.
 
@@ -63,6 +71,7 @@ words:
     article: το
     ru: Мексика
     pos: noun
+    number: singular
     example: Το Μεξικό είναι μακριά από εδώ.
     exampleRu: Мексика далеко отсюда.
 
@@ -70,6 +79,7 @@ words:
     article: ο
     ru: Канада
     pos: noun
+    number: singular
     example: Ο Καναδάς έχει κρύο χειμώνα.
     exampleRu: В Канаде холодная зима.
 
@@ -77,6 +87,7 @@ words:
     article: ο
     ru: Ливан
     pos: noun
+    number: singular
     example: Ο Λίβανος είναι στη Μέση Ανατολή.
     exampleRu: Ливан на Ближнем Востоке.
 
@@ -101,6 +112,7 @@ words:
     article: η
     ru: Европа
     pos: noun
+    number: singular
     example: Η Ευρώπη έχει πολλές γλώσσες.
     exampleRu: В Европе много языков.
 
@@ -108,6 +120,7 @@ words:
     article: η
     ru: Азия
     pos: noun
+    number: singular
     example: Η Ασία είναι η μεγαλύτερη ήπειρος.
     exampleRu: Азия — самый большой континент.
 
@@ -122,6 +135,7 @@ words:
     article: η
     ru: Африка
     pos: noun
+    number: singular
     example: Στην Αφρική κάνει πολλή ζέστη.
     exampleRu: В Африке очень жарко.
 
@@ -129,6 +143,7 @@ words:
     article: η
     ru: Антарктида
     pos: noun
+    number: singular
     example: Στην Ανταρκτική δεν μένει κανείς.
     exampleRu: В Антарктиде никто не живёт.
 
@@ -136,6 +151,7 @@ words:
     article: η
     ru: Океания
     pos: noun
+    number: singular
 
   # ─── Национальности ────────────────────────────────────────
     example: Η Ωκεανία έχει πολλά νησιά.
@@ -401,6 +417,7 @@ words:
     article: η
     ru: Европейский Союз
     pos: noun
+    number: singular
     irregular: true
     note: словосочетание, склоняются оба слова. Множественного числа нет
     cases:
@@ -421,6 +438,7 @@ words:
     article: η
     ru: Афины
     pos: noun
+    number: singular
     note: "в книжной речи род. п. των Αθηνών = της Αθήνας"
     example: Η Αθήνα είναι η πρωτεύουσα της Ελλάδας.
     exampleRu: Афины — столица Греции.
@@ -429,6 +447,7 @@ words:
     article: η
     ru: Италия
     pos: noun
+    number: singular
     example: Η Ιταλία είναι κοντά στην Ελλάδα.
     exampleRu: Италия недалеко от Греции.
 
@@ -436,6 +455,7 @@ words:
     article: η
     ru: Рим
     pos: noun
+    number: singular
     example: Η Ρώμη είναι η πρωτεύουσα της Ιταλίας.
     exampleRu: Рим — столица Италии.
 
@@ -443,6 +463,7 @@ words:
     article: το
     ru: Эгейское море
     pos: noun
+    number: singular
     note: "полностью — το Αιγαίο Πέλαγος"
     example: Τα νησιά του Αιγαίου είναι πανέμορφα.
     exampleRu: Острова Эгейского моря прекрасны.
@@ -457,6 +478,7 @@ words:
     article: η
     ru: Женева
     pos: noun
+    number: singular
     example: Η Γενεύη είναι στην Ελβετία.
     exampleRu: Женева находится в Швейцарии.
 
@@ -464,4 +486,5 @@ words:
     article: η
     ru: Лозанна
     pos: noun
+    number: singular
     note: "в учебнике написано Λοζάνη, принятое написание — Λωζάνη"

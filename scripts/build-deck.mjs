@@ -9,7 +9,7 @@ import { parse } from 'yaml';
 import { slugify, normalize } from '../src/lib/greek.mjs';
 import {
   ARTICLES as CASE_ARTICLES, adjectiveForms, conjugatePresent, declineNoun,
-  feminineAccusativeArticle, futurePersons, imperfectForm, pastPersons, simpleFuture,
+  feminineAccusativeArticle, futurePersons, imperfectForm, pastPersons, simpleFuture, withoutPlural,
 } from './morphology.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -184,8 +184,30 @@ function buildWord(file, topic, lesson, raw, index) {
     id = `${custom}:${pos}`;
   }
 
+  // number: singular — у слова нет множественного числа: названия стран,
+  // городов, мест. Правило его построит («οι Ελλάδες»), а спрашивать такое
+  // в упражнении на падежи нельзя.
+  let singular = false;
+  if (raw.number != null) {
+    if (raw.number !== 'singular') {
+      err(file, el, `number: «${raw.number}» — допустимо только number: singular`);
+      return null;
+    }
+    if (pos !== 'noun') {
+      err(file, el, `number: singular бывает только у существительных, а тут pos: ${pos}`);
+      return null;
+    }
+    if (forms.plural) {
+      err(file, el, 'number: singular и forms.plural противоречат друг другу — оставь одно');
+      return null;
+    }
+    singular = true;
+  }
+
   const irregular = raw.irregular === true;
-  const declension = applyMorphology(file, el, stem, display, pos, article, forms, irregular, raw.cases, id);
+  const declension = applyMorphology(
+    file, el, stem, display, pos, article, forms, irregular, raw.cases, id, singular,
+  );
 
   if (raw.example && !raw.example.includes(' ')) {
     warn(file, el, 'example выглядит как одно слово — для cloze нужно предложение');
@@ -203,6 +225,7 @@ function buildWord(file, topic, lesson, raw, index) {
     pos,
     forms: Object.keys(forms).length ? forms : undefined,
     declension,
+    number: singular ? 'singular' : undefined,
     irregular: irregular || undefined,
     example: raw.example?.trim(),
     exampleRu: raw.exampleRu?.trim(),
@@ -225,7 +248,7 @@ function buildWord(file, topic, lesson, raw, index) {
  * Где форм нет вовсе, а правило применимо — форма подставляется,
  * чтобы не писать руками предсказуемое.
  */
-function applyMorphology(file, el, stem, display, pos, article, forms, irregular, manualCases, wordId) {
+function applyMorphology(file, el, stem, display, pos, article, forms, irregular, manualCases, wordId, singular) {
   const check = (key, expected, actual, kind) => {
     if (!expected) return;
     if (!actual) {
@@ -331,13 +354,14 @@ function applyMorphology(file, el, stem, display, pos, article, forms, irregular
       // и первые два работают сами по себе. Раньше здесь терялось всё:
       // у словосочетаний ключ cases: молча ни на что не влиял.
       if (manualCases || WIKTIONARY[wordId]) {
-        return buildDeclension(file, el, display, r, article, manualCases, WIKTIONARY[wordId]);
+        return buildDeclension(file, el, display, r, article, manualCases, WIKTIONARY[wordId], singular);
       }
       if (!forms.plural && !irregular) warn(file, el, `склонение не выведено: ${r.skip}`);
       return undefined;
     }
-    check('plural', r.table.nom[1], forms.plural, 'noun');
-    return buildDeclension(file, el, display, r, article, manualCases, WIKTIONARY[wordId]);
+    // Иначе выведенное «οι Ελλάδες» попало бы в forms.plural и в список слов
+    if (!singular) check('plural', r.table.nom[1], forms.plural, 'noun');
+    return buildDeclension(file, el, display, r, article, manualCases, WIKTIONARY[wordId], singular);
   }
   return undefined;
 }
@@ -352,7 +376,7 @@ const CASES = ['nom', 'gen', 'acc', 'voc'];
  * Клетки, которые правилами не выводятся, остаются null. Их можно заполнить
  * вручную через ключ `cases` в yaml — он же перекрывает выведенное.
  */
-function buildDeclension(file, el, display, r, article, manualCases, wiktionary) {
+function buildDeclension(file, el, display, r, article, manualCases, wiktionary, singular) {
   const arts = CASE_ARTICLES[r.gender];
   // Правило могло отказаться целиком — тогда выведенных клеток просто нет,
   // а руками вписанные и найденные в Викисловаре остаются на своих местах.
@@ -391,6 +415,10 @@ function buildDeclension(file, el, display, r, article, manualCases, wiktionary)
     out.voc[1] = out.nom[1].replace(/^(οι|τα)\s+/, '');
   }
 
+  // Множественного у слова нет — отсутствие формы тут не пробел, а факт,
+  // поэтому и в счёт пустых клеток не идёт.
+  const result = singular ? withoutPlural(out) : out;
+
   if (manualCases) {
     const unknown = Object.keys(manualCases).filter((k) => !CASES.includes(k));
     if (unknown.length) {
@@ -398,15 +426,15 @@ function buildDeclension(file, el, display, r, article, manualCases, wiktionary)
     }
   }
   for (const c of CASES) {
-    for (const num of [0, 1]) {
-      if (out[c][num]) continue;
+    for (const num of singular ? [0] : [0, 1]) {
+      if (result[c][num]) continue;
       const key = `${c}${num}`;
       declensionGaps.set(key, (declensionGaps.get(key) ?? 0) + 1);
       gapWords.push(`${article} ${el}`);
     }
   }
 
-  return out;
+  return result;
 }
 
 // Грубая проверка вхождения: греческие слова в примере склоняются,

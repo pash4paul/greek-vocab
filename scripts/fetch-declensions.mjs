@@ -145,8 +145,10 @@ async function main() {
   const cache = loadCache();
 
   const nouns = deck.words.filter((w) => w.pos === 'noun' && w.declension && !w.irregular);
+  // У слов с number: singular пустое множественное — не пробел, искать его незачем
+  const numbers = (w) => (w.number === 'singular' ? [0] : [0, 1]);
   const hasGap = (w) =>
-    ['nom', 'gen', 'acc', 'voc'].some((c) => !w.declension[c][0] || !w.declension[c][1]);
+    ['nom', 'gen', 'acc', 'voc'].some((c) => numbers(w).some((n) => !w.declension[c][n]));
 
   const targets = (FETCH_ALL ? nouns : nouns.filter(hasGap)).slice(0, LIMIT);
   console.log(`Слов к проверке: ${targets.length}${FETCH_ALL ? ' (все существительные)' : ' (только с пустыми клетками)'}`);
@@ -178,7 +180,7 @@ async function main() {
 
     const entry = {};
     for (const c of ['nom', 'gen', 'acc', 'voc']) {
-      for (const num of [0, 1]) {
+      for (const num of numbers(w)) {
         const wik = table[c]?.[num];
         if (!wik) continue;
         const mine = w.declension[c][num];
