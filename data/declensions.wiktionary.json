@@ -1,6 +1,6 @@
 {
   "source": "el.wiktionary.org",
-  "fetchedWords": 171,
+  "fetchedWords": 184,
   "cells": {
     "fili:noun": {
       "gen": [
@@ -1234,6 +1234,180 @@
       "gen": [
         null,
         "των τοιχογραφιών"
+      ]
+    },
+    "synaylia:noun": {
+      "gen": [
+        null,
+        "των συναυλιών"
+      ]
+    },
+    "aerolimenas:noun": {
+      "gen": [
+        null,
+        "των αερολιμένων"
+      ]
+    },
+    "epivatis:noun": {
+      "gen": [
+        null,
+        "των επιβατών"
+      ]
+    },
+    "akyrosi:noun": {
+      "nom": [
+        null,
+        "οι ακυρώσεις"
+      ],
+      "gen": [
+        null,
+        "των ακυρώσεων"
+      ],
+      "acc": [
+        null,
+        "τις ακυρώσεις"
+      ],
+      "voc": [
+        null,
+        "ακυρώσεις"
+      ]
+    },
+    "anachorisi:noun": {
+      "nom": [
+        null,
+        "οι αναχωρήσεις"
+      ],
+      "gen": [
+        null,
+        "των αναχωρήσεων"
+      ],
+      "acc": [
+        null,
+        "τις αναχωρήσεις"
+      ],
+      "voc": [
+        null,
+        "αναχωρήσεις"
+      ]
+    },
+    "afixi:noun": {
+      "nom": [
+        null,
+        "οι αφίξεις"
+      ],
+      "gen": [
+        null,
+        "των αφίξεων"
+      ],
+      "acc": [
+        null,
+        "τις αφίξεις"
+      ],
+      "voc": [
+        null,
+        "αφίξεις"
+      ]
+    },
+    "thesi:noun": {
+      "nom": [
+        null,
+        "οι θέσεις"
+      ],
+      "gen": [
+        null,
+        "των θέσεων"
+      ],
+      "acc": [
+        null,
+        "τις θέσεις"
+      ],
+      "voc": [
+        null,
+        "θέσεις"
+      ]
+    },
+    "kathysterisi:noun": {
+      "nom": [
+        null,
+        "οι καθυστερήσεις"
+      ],
+      "gen": [
+        null,
+        "των καθυστερήσεων"
+      ],
+      "acc": [
+        null,
+        "τις καθυστερήσεις"
+      ],
+      "voc": [
+        null,
+        "καθυστερήσεις"
+      ]
+    },
+    "ptisi:noun": {
+      "nom": [
+        null,
+        "οι πτήσεις"
+      ],
+      "gen": [
+        null,
+        "των πτήσεων"
+      ],
+      "acc": [
+        null,
+        "τις πτήσεις"
+      ],
+      "voc": [
+        null,
+        "πτήσεις"
+      ]
+    },
+    "gnomi:noun": {
+      "nom": [
+        null,
+        "οι γνώμες"
+      ],
+      "gen": [
+        null,
+        "των γνωμών"
+      ],
+      "acc": [
+        null,
+        "τις γνώμες"
+      ],
+      "voc": [
+        null,
+        "γνώμες"
+      ]
+    },
+    "taytotita:noun": {
+      "gen": [
+        null,
+        "των ταυτοτήτων"
+      ]
+    },
+    "empeiria:noun": {
+      "gen": [
+        null,
+        "των εμπειριών"
+      ]
+    },
+    "yli:noun": {
+      "nom": [
+        null,
+        "οι ύλες"
+      ],
+      "gen": [
+        null,
+        "των υλών"
+      ],
+      "acc": [
+        null,
+        "τις ύλες"
+      ],
+      "voc": [
+        null,
+        "ύλες"
       ]
     }
   }
