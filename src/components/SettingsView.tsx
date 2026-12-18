@@ -1,10 +1,12 @@
-import { useRef, useState, useSyncExternalStore } from 'react';
+import { useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import type { CardKind, Deck, GrammCase, Progress, Settings } from '../types.ts';
 import { CARD_KINDS, CASES, CASE_LABEL, KIND_LABEL } from '../types.ts';
 import { emptyProgress, exportProgress, importProgress } from '../lib/storage.ts';
 import {
   allVoices, getGreekVoice, getRecentEvents, greekVoices, speak, supported,
 } from '../lib/tts.ts';
+import { OWN, lessonShort } from '../lib/lessons.ts';
+import { unstartedByLesson } from '../lib/session.ts';
 import { buildTime, checkForUpdate, type UpdateCheck } from '../lib/pwa.ts';
 import {
   connect, disconnect, getSyncStatus, requestSync, resetRemote, subscribeSync, type SyncStatus,
@@ -27,6 +29,8 @@ export function SettingsView({ deck, progress, tts, onChange, onReplace }: Props
 
   const patch = (p: Partial<Settings>) => onChange({ ...s, ...p });
   const cases = s.enabledCases ?? CASES;
+  const lessons = s.enabledLessons ?? [];
+  const unstarted = useMemo(() => unstartedByLesson(deck, progress.cards), [deck, progress.cards]);
 
   const toggleKind = (k: CardKind) => {
     const has = s.enabledKinds.includes(k);
@@ -46,6 +50,10 @@ export function SettingsView({ deck, progress, tts, onChange, onReplace }: Props
   const toggleTopic = (t: string) => {
     const has = s.enabledTopics.includes(t);
     patch({ enabledTopics: has ? s.enabledTopics.filter((x) => x !== t) : [...s.enabledTopics, t] });
+  };
+
+  const toggleLesson = (l: string) => {
+    patch({ enabledLessons: lessons.includes(l) ? lessons.filter((x) => x !== l) : [...lessons, l] });
   };
 
   const doExport = () => {
@@ -247,9 +255,36 @@ export function SettingsView({ deck, progress, tts, onChange, onReplace }: Props
       </section>
 
       <section>
+        <h3>Урок, который учу сейчас</h3>
+        <p className="muted small">
+          Новые слова берутся только из отмеченных уроков. Повторения идут по всем
+          урокам, чтобы выученное не забывалось. Ничего не отмечено — новые слова
+          берутся отовсюду. Мелкое число — сколько слов урока ещё не начато.
+        </p>
+        <div className="chips">
+          {[...deck.lessons, OWN].map((l) => (
+            <button
+              key={l}
+              className={`chip ${lessons.includes(l) ? 'on' : ''}`}
+              aria-pressed={lessons.includes(l)}
+              onClick={() => toggleLesson(l)}
+            >
+              {lessonShort(l)}
+              <small className="chip-count">{unstarted.get(l) ?? '✓'}</small>
+            </button>
+          ))}
+        </div>
+        {lessons.length > 0 && s.enabledTopics.length > 0 && (
+          <p className="muted small">
+            Отмечены ещё и темы: новое слово должно подойти и по уроку, и по теме.
+          </p>
+        )}
+      </section>
+
+      <section>
         <h3>Темы</h3>
         <p className="muted small">
-          Ничего не отмечено — учатся все темы. Отметь, чтобы сузиться до конкретных уроков.
+          Ничего не отмечено — учатся все темы. Отметь, чтобы сузиться до нужных: остальные перестанут и повторяться.
         </p>
         <div className="chips">
           {deck.topics.map((t) => (

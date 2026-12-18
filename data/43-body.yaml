@@ -1,0 +1,180 @@
+topic: Части тела
+lesson: "43"
+
+words:
+  - el: σώμα
+    article: το
+    ru: тело
+    pos: noun
+    example: Η γυμναστική κάνει καλό στο σώμα.
+    exampleRu: Гимнастика полезна для тела.
+
+  - el: κεφάλι
+    article: το
+    ru: голова
+    pos: noun
+    example: Με πονάει το κεφάλι μου.
+    exampleRu: У меня болит голова.
+
+  - el: μυαλό
+    article: το
+    ru: мозг, ум
+    pos: noun
+    example: Πού έχεις το μυαλό σου;
+    exampleRu: О чём ты только думаешь?
+
+  - el: μέτωπο
+    article: το
+    ru: лоб
+    pos: noun
+    example: Το μέτωπό σου είναι ζεστό.
+    exampleRu: У тебя горячий лоб.
+
+  - el: φρύδι
+    article: το
+    ru: бровь
+    pos: noun
+    example: Έχει μαύρα φρύδια.
+    exampleRu: У неё чёрные брови.
+
+  - el: αυτί
+    article: το
+    ru: ухо
+    pos: noun
+    example: Με πονάει το αυτί μου.
+    exampleRu: У меня болит ухо.
+
+  - el: δόντι
+    article: το
+    ru: зуб
+    pos: noun
+    example: Πλένω τα δόντια μου κάθε βράδυ.
+    exampleRu: Я чищу зубы каждый вечер.
+
+  - el: χείλος
+    article: το
+    ru: губа; край
+    pos: noun
+    irregular: true
+    note: обычно во мн. ч. — τα χείλη, в речи τα χείλια
+    cases:
+      gen: [~, των χειλιών]
+    example: Τα χείλη της είναι κόκκινα.
+    exampleRu: У неё красные губы.
+
+  - el: λαιμός
+    article: ο
+    ru: горло, шея
+    pos: noun
+    example: Με πονάει ο λαιμός μου.
+    exampleRu: У меня болит горло.
+
+  - el: ώμος
+    article: ο
+    ru: плечо
+    pos: noun
+    example: Έχει την τσάντα στον ώμο.
+    exampleRu: Сумка у неё на плече.
+
+  - el: χέρι
+    article: το
+    ru: рука
+    pos: noun
+    example: "Πλύνε τα χέρια σου!"
+    exampleRu: "Помой руки!"
+
+  - el: αγκώνας
+    article: ο
+    ru: локоть
+    pos: noun
+    cases:
+      gen: [~, των αγκώνων]
+    example: Χτύπησα τον αγκώνα μου.
+    exampleRu: Я ударился локтем.
+
+  - el: δάχτυλο
+    article: το
+    ru: палец
+    pos: noun
+    note: пишется и δάκτυλο
+    example: Έκοψα το δάχτυλό μου.
+    exampleRu: Я порезал палец.
+
+  - el: νύχι
+    article: το
+    ru: ноготь
+    pos: noun
+    example: Βάφει τα νύχια της κόκκινα.
+    exampleRu: Она красит ногти в красный.
+
+  - el: στήθος
+    article: το
+    ru: грудь
+    pos: noun
+    example: Νιώθω πόνο στο στήθος.
+    exampleRu: Я чувствую боль в груди.
+
+  - el: πλάτη
+    article: η
+    ru: спина
+    pos: noun
+    irregular: true
+    cases:
+      nom: [~, οι πλάτες]
+      gen: [~, των πλατών]
+      acc: [~, τις πλάτες]
+    forms:
+      plural: πλάτες
+    example: Με πονάει η πλάτη μου.
+    exampleRu: У меня болит спина.
+
+  - el: μέση
+    article: η
+    ru: талия, поясница; середина
+    pos: noun
+    example: Με πονάει η μέση μου.
+    exampleRu: У меня болит поясница.
+
+  - el: στομάχι
+    article: το
+    ru: желудок
+    pos: noun
+    example: Έχω πόνο στο στομάχι.
+    exampleRu: У меня болит желудок.
+
+  - el: κοιλιά
+    article: η
+    ru: живот
+    pos: noun
+    example: Με πονάει η κοιλιά μου.
+    exampleRu: У меня болит живот.
+
+  - el: πόδι
+    article: το
+    ru: нога
+    pos: noun
+    example: Έσπασε το πόδι του.
+    exampleRu: Он сломал ногу.
+
+  - el: γόνατο
+    article: το
+    ru: колено
+    pos: noun
+    example: Έπεσα και χτύπησα το γόνατο.
+    exampleRu: Я упал и ударил колено.
+
+  - el: φιλί
+    id: fili-poceluy
+    article: το
+    ru: поцелуй
+    pos: noun
+    example: Σου στέλνω ένα φιλί.
+    exampleRu: Шлю тебе поцелуй.
+
+  - el: φιλάκι
+    article: το
+    ru: поцелуйчик
+    pos: noun
+    note: "в конце письма или разговора — φιλάκια!"
+    example: "Πολλά φιλάκια από τη Μύκονο!"
+    exampleRu: "Целую крепко, привет с Миконоса!"

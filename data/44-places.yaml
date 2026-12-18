@@ -1,0 +1,663 @@
+topic: Города, острова и места
+lesson: "44"
+
+words:
+  - el: Θεσσαλονίκη
+    article: η
+    ru: Салоники
+    pos: noun
+    number: singular
+    example: Η Θεσσαλονίκη είναι η δεύτερη πόλη της Ελλάδας.
+    exampleRu: Салоники — второй город Греции.
+
+  - el: Πειραιάς
+    article: ο
+    ru: Пирей (порт Афин)
+    pos: noun
+    number: singular
+    example: Το πλοίο φεύγει από τον Πειραιά.
+    exampleRu: Корабль отходит из Пирея.
+
+  - el: Πάτρα
+    article: η
+    ru: Патры (город)
+    pos: noun
+    number: singular
+    example: Το καρναβάλι της Πάτρας είναι γνωστό.
+    exampleRu: Карнавал в Патрах известен.
+
+  - el: Βόλος
+    article: ο
+    ru: Волос (город)
+    pos: noun
+    number: singular
+    example: Ο Βόλος είναι κοντά στο Πήλιο.
+    exampleRu: Волос находится рядом с Пелионом.
+
+  - el: Λαμία
+    article: η
+    ru: Ламия (город)
+    pos: noun
+    number: singular
+    example: Περνάμε από τη Λαμία.
+    exampleRu: Мы проезжаем через Ламию.
+
+  - el: Καλαμάτα
+    article: η
+    ru: Каламата (город)
+    pos: noun
+    number: singular
+    example: Οι ελιές είναι από την Καλαμάτα.
+    exampleRu: Оливки из Каламаты.
+
+  - el: Καρδίτσα
+    article: η
+    ru: Кардица (город)
+    pos: noun
+    number: singular
+    example: Η Καρδίτσα είναι στη Θεσσαλία.
+    exampleRu: Кардица находится в Фессалии.
+
+  - el: Κοζάνη
+    article: η
+    ru: Козани (город)
+    pos: noun
+    number: singular
+    example: Στην Κοζάνη κάνει κρύο.
+    exampleRu: В Козани холодно.
+
+  - el: Θήβα
+    article: η
+    ru: Фивы (город)
+    pos: noun
+    number: singular
+    example: Η Θήβα είναι αρχαία πόλη.
+    exampleRu: Фивы — древний город.
+
+  - el: Τρίκαλα
+    article: τα
+    ru: Трикала (город)
+    pos: noun
+    irregular: true
+    cases:
+      nom: [~, τα Τρίκαλα]
+      gen: [~, των Τρικάλων]
+      acc: [~, τα Τρίκαλα]
+    forms:
+      plural: Τρίκαλα
+    example: Τα Τρίκαλα είναι κοντά στα Μετέωρα.
+    exampleRu: Трикала находится рядом с Метеорами.
+
+  - el: Μαραθώνας
+    article: ο
+    ru: Марафон (местность под Афинами)
+    pos: noun
+    number: singular
+    example: Ο Μαραθώνας είναι κοντά στην Αθήνα.
+    exampleRu: Марафон находится недалеко от Афин.
+
+  - el: Πλάκα
+    article: η
+    ru: Плака (район Афин)
+    pos: noun
+    number: singular
+    example: Η Πλάκα είναι κάτω από την Ακρόπολη.
+    exampleRu: Плака находится под Акрополем.
+
+  - el: Αμπελόκηποι
+    article: οι
+    ru: Амбелокипи (район Афин)
+    pos: noun
+    irregular: true
+    cases:
+      nom: [~, οι Αμπελόκηποι]
+      gen: [~, των Αμπελοκήπων]
+      acc: [~, τους Αμπελόκηπους]
+    forms:
+      plural: Αμπελόκηποι
+    example: Μένω στους Αμπελόκηπους.
+    exampleRu: Я живу в Амбелокипи.
+
+  - el: Κυψέλη
+    article: η
+    ru: Кипсели (район Афин)
+    pos: noun
+    number: singular
+    example: Η Κυψέλη είναι παλιά γειτονιά.
+    exampleRu: Кипсели — старый район.
+
+  - el: Εκάλη
+    article: η
+    ru: Экали (пригород Афин)
+    pos: noun
+    number: singular
+    example: Στην Εκάλη έχει ακριβά σπίτια.
+    exampleRu: В Экали дорогие дома.
+
+  - el: Χολαργός
+    article: ο
+    ru: Холаргос (пригород Афин)
+    pos: noun
+    number: singular
+    example: Το μετρό σταματάει στον Χολαργό.
+    exampleRu: Метро останавливается в Холаргосе.
+
+  - el: Κρήτη
+    article: η
+    ru: Крит
+    pos: noun
+    number: singular
+    example: Η Κρήτη είναι το πιο μεγάλο νησί της Ελλάδας.
+    exampleRu: Крит — самый большой остров Греции.
+
+  - el: κρητικός
+    ru: критский
+    pos: adj
+    example: Μου αρέσουν οι κρητικοί χοροί.
+    exampleRu: Мне нравятся критские танцы.
+
+  - el: Κέρκυρα
+    article: η
+    ru: Корфу
+    pos: noun
+    number: singular
+    example: Η Κέρκυρα είναι πολύ πράσινη.
+    exampleRu: Корфу очень зелёный.
+
+  - el: Ρόδος
+    article: η
+    ru: Родос
+    pos: noun
+    number: singular
+    example: Η Ρόδος έχει μια παλιά πόλη.
+    exampleRu: На Родосе есть старый город.
+
+  - el: Κυκλάδες
+    article: οι
+    ru: Киклады (острова)
+    pos: noun
+    irregular: true
+    cases:
+      nom: [~, οι Κυκλάδες]
+      gen: [~, των Κυκλάδων]
+      acc: [~, τις Κυκλάδες]
+    forms:
+      plural: Κυκλάδες
+    example: Οι Κυκλάδες είναι στο Αιγαίο.
+    exampleRu: Киклады находятся в Эгейском море.
+
+  - el: Σαντορίνη
+    article: η
+    ru: Санторини
+    pos: noun
+    number: singular
+    example: Η Σαντορίνη έχει υπέροχη θέα.
+    exampleRu: На Санторини чудесный вид.
+
+  - el: Φηρά
+    article: τα
+    ru: Фира (главный город Санторини)
+    pos: noun
+    irregular: true
+    cases:
+      nom: [~, τα Φηρά]
+      gen: [~, των Φηρών]
+      acc: [~, τα Φηρά]
+    forms:
+      plural: Φηρά
+    example: Τα Φηρά είναι πάνω από τη θάλασσα.
+    exampleRu: Фира стоит над морем.
+
+  - el: Οία
+    article: η
+    ru: Ия (посёлок на Санторини)
+    pos: noun
+    number: singular
+    example: Βλέπουμε το ηλιοβασίλεμα στην Οία.
+    exampleRu: Мы смотрим закат в Ии.
+
+  - el: Καμάρι
+    article: το
+    ru: Камари (посёлок на Санторини)
+    pos: noun
+    number: singular
+    example: Το Καμάρι έχει μαύρη άμμο.
+    exampleRu: В Камари чёрный песок.
+
+  - el: Ακρωτήρι
+    article: το
+    ru: Акротири (древний город на Санторини)
+    pos: noun
+    number: singular
+    example: Στο Ακρωτήρι υπάρχουν αρχαίες τοιχογραφίες.
+    exampleRu: В Акротири есть древние фрески.
+
+  - el: Μύκονος
+    article: η
+    ru: Миконос
+    pos: noun
+    number: singular
+    example: Η Μύκονος έχει πολλούς τουρίστες.
+    exampleRu: На Миконосе много туристов.
+
+  - el: Νάξος
+    article: η
+    ru: Наксос
+    pos: noun
+    number: singular
+    example: Η Νάξος έχει ωραία τυριά.
+    exampleRu: На Наксосе вкусные сыры.
+
+  - el: Πάρος
+    article: η
+    ru: Парос
+    pos: noun
+    number: singular
+    example: Πάμε διακοπές στην Πάρο.
+    exampleRu: Мы едем в отпуск на Парос.
+
+  - el: Μήλος
+    article: η
+    ru: Милос
+    pos: noun
+    number: singular
+    example: Η Μήλος έχει όμορφες παραλίες.
+    exampleRu: На Милосе красивые пляжи.
+
+  - el: Σύρος
+    article: η
+    ru: Сирос
+    pos: noun
+    number: singular
+    example: Η Σύρος είναι στις Κυκλάδες.
+    exampleRu: Сирос находится на Кикладах.
+
+  - el: Δήλος
+    article: η
+    ru: Делос
+    pos: noun
+    number: singular
+    example: Στη Δήλο δε μένει κανένας.
+    exampleRu: На Делосе никто не живёт.
+
+  - el: Αίγινα
+    article: η
+    ru: Эгина
+    pos: noun
+    number: singular
+    example: Η Αίγινα έχει φιστίκια.
+    exampleRu: Эгина славится фисташками.
+
+  - el: ο ναός της Αφαίας
+    ru: храм Афайи (на Эгине)
+    pos: phrase
+    example: Ο ναός της Αφαίας είναι στην Αίγινα.
+    exampleRu: Храм Афайи находится на Эгине.
+
+  - el: ο ναός του Ηφαίστου
+    ru: храм Гефеста (в Афинах)
+    pos: phrase
+    example: Ο ναός του Ηφαίστου είναι στην αρχαία αγορά.
+    exampleRu: Храм Гефеста находится на древней агоре.
+
+  - el: Κλήμα
+    id: klima-aegina
+    article: το
+    ru: Клима (пляж на Эгине)
+    pos: noun
+    number: singular
+    example: Κολυμπάμε στο Κλήμα.
+    exampleRu: Мы купаемся в Климе.
+
+  - el: Παχιά Ράχη
+    article: η
+    ru: Пахья-Рахи (деревня на Эгине)
+    pos: noun
+    number: singular
+    irregular: true
+    cases:
+      gen: [της Παχιάς Ράχης, ~]
+      acc: [την Παχιά Ράχη, ~]
+    example: Η Παχιά Ράχη είναι χωριό της Αίγινας.
+    exampleRu: Пахья-Рахи — деревня на Эгине.
+
+  - el: Ύδρα
+    article: η
+    ru: Идра
+    pos: noun
+    number: singular
+    example: Στην Ύδρα δεν έχει αυτοκίνητα.
+    exampleRu: На Идре нет автомобилей.
+
+  - el: Κάλυμνος
+    article: η
+    ru: Калимнос
+    pos: noun
+    number: singular
+    example: Η Κάλυμνος είναι κοντά στην Τουρκία.
+    exampleRu: Калимнос находится близко к Турции.
+
+  - el: Λέρος
+    article: η
+    ru: Лерос
+    pos: noun
+    number: singular
+    example: Η Λέρος είναι μικρό νησί.
+    exampleRu: Лерос — маленький остров.
+
+  - el: Χίος
+    article: η
+    ru: Хиос
+    pos: noun
+    number: singular
+    example: Η μαστίχα είναι από τη Χίο.
+    exampleRu: Мастика — с Хиоса.
+
+  - el: Σαμοθράκη
+    article: η
+    ru: Самофракия
+    pos: noun
+    number: singular
+    example: Η Σαμοθράκη έχει ψηλό βουνό.
+    exampleRu: На Самофракии высокая гора.
+
+  - el: Αγιάσος
+    article: η
+    ru: Айясос (город на Лесбосе)
+    pos: noun
+    number: singular
+    irregular: true
+    cases:
+      gen: [της Αγιάσου, ~]
+      acc: [την Αγιάσο, ~]
+    example: Η Αγιάσος είναι στη Μυτιλήνη.
+    exampleRu: Айясос находится на Лесбосе.
+
+  - el: Πελοπόννησος
+    article: η
+    ru: Пелопоннес
+    pos: noun
+    number: singular
+    example: Η Καλαμάτα είναι στην Πελοπόννησο.
+    exampleRu: Каламата находится на Пелопоннесе.
+
+  - el: Θράκη
+    article: η
+    ru: Фракия
+    pos: noun
+    number: singular
+    example: Η Θράκη είναι στα σύνορα με την Τουρκία.
+    exampleRu: Фракия находится на границе с Турцией.
+
+  - el: Χαλκιδική
+    article: η
+    ru: Халкидики
+    pos: noun
+    number: singular
+    example: Η Χαλκιδική έχει υπέροχες θάλασσες.
+    exampleRu: На Халкидики чудесное море.
+
+  - el: Πήλιο
+    article: το
+    ru: Пелион (гора)
+    pos: noun
+    number: singular
+    example: Τον χειμώνα πάμε στο Πήλιο.
+    exampleRu: Зимой мы ездим на Пелион.
+
+  - el: Μακρυνίτσα
+    article: η
+    ru: Макриница (деревня на Пелионе)
+    pos: noun
+    number: singular
+    example: Η Μακρυνίτσα είναι στο Πήλιο.
+    exampleRu: Макриница находится на Пелионе.
+
+  - el: Πορταριά
+    article: η
+    ru: Портарья (деревня на Пелионе)
+    pos: noun
+    number: singular
+    example: Η Πορταριά έχει πέτρινα σπίτια.
+    exampleRu: В Портарье каменные дома.
+
+  - el: Όλυμπος
+    article: ο
+    ru: Олимп
+    pos: noun
+    irregular: true
+    number: singular
+    cases:
+      gen: [του Ολύμπου, ~]
+    example: Ο Όλυμπος είναι το πιο ψηλό βουνό της Ελλάδας.
+    exampleRu: Олимп — самая высокая гора Греции.
+
+  - el: Παρνασσός
+    article: ο
+    ru: Парнас
+    pos: noun
+    number: singular
+    example: Κάνουμε σκι στον Παρνασσό.
+    exampleRu: Мы катаемся на лыжах на Парнасе.
+
+  - el: Ταΰγετος
+    article: ο
+    ru: Тайгет (гора)
+    pos: noun
+    number: singular
+    example: Ο Ταΰγετος είναι στην Πελοπόννησο.
+    exampleRu: Тайгет находится на Пелопоннесе.
+
+  - el: Νέστος
+    article: ο
+    ru: Нестос (река)
+    pos: noun
+    number: singular
+    example: Ο Νέστος είναι ποτάμι στη Θράκη.
+    exampleRu: Нестос — река во Фракии.
+
+  - el: Κερκίνη
+    article: η
+    ru: Керкини (озеро)
+    pos: noun
+    number: singular
+    example: Η λίμνη Κερκίνη έχει πολλά πουλιά.
+    exampleRu: На озере Керкини много птиц.
+
+  - el: η λίμνη Πλαστήρα
+    ru: озеро Пластира
+    pos: phrase
+    example: Η λίμνη Πλαστήρα είναι κοντά στην Καρδίτσα.
+    exampleRu: Озеро Пластира — рядом с Кардицей.
+
+  - el: Δαδιά
+    article: η
+    ru: Дадья (лес-заповедник)
+    pos: noun
+    number: singular
+    example: Στο δάσος της Δαδιάς ζουν σπάνια πουλιά.
+    exampleRu: В лесу Дадья живут редкие птицы.
+
+  - el: Μεσόγειος
+    article: η
+    ru: Средиземное море
+    pos: noun
+    number: singular
+    example: Η Μεσόγειος είναι ζεστή θάλασσα.
+    exampleRu: Средиземное море — тёплое.
+
+  - el: Νέα Υόρκη
+    article: η
+    ru: Нью-Йорк
+    pos: noun
+    number: singular
+    irregular: true
+    cases:
+      gen: [της Νέας Υόρκης, ~]
+      acc: [τη Νέα Υόρκη, ~]
+    example: Η Νέα Υόρκη δεν κοιμάται ποτέ.
+    exampleRu: Нью-Йорк никогда не спит.
+
+  - el: Μανχάταν
+    article: το
+    ru: Манхэттен
+    pos: noun
+    irregular: true
+    cases:
+      nom: [το Μανχάταν, ~]
+      gen: [του Μανχάταν, ~]
+      acc: [το Μανχάταν, ~]
+    example: Δουλεύει στο Μανχάταν.
+    exampleRu: Он работает на Манхэттене.
+
+  - el: Αστόρια
+    article: η
+    ru: Астория (район Нью-Йорка)
+    pos: noun
+    number: singular
+    example: Στην Αστόρια μένουν πολλοί Έλληνες.
+    exampleRu: В Астории живёт много греков.
+
+  - el: Κεμπέκ
+    article: το
+    ru: Квебек
+    pos: noun
+    irregular: true
+    cases:
+      nom: [το Κεμπέκ, ~]
+      gen: [του Κεμπέκ, ~]
+      acc: [το Κεμπέκ, ~]
+    example: Στο Κεμπέκ μιλάνε γαλλικά.
+    exampleRu: В Квебеке говорят по-французски.
+
+  - el: Μαδρίτη
+    article: η
+    ru: Мадрид
+    pos: noun
+    number: singular
+    example: Η Μαδρίτη είναι η πρωτεύουσα της Ισπανίας.
+    exampleRu: Мадрид — столица Испании.
+
+  - el: Βαρκελώνη
+    article: η
+    ru: Барселона
+    pos: noun
+    number: singular
+    example: Η Βαρκελώνη έχει ωραία κτίρια.
+    exampleRu: В Барселоне красивые здания.
+
+  - el: Μιλάνο
+    article: το
+    ru: Милан
+    pos: noun
+    number: singular
+    example: Το Μιλάνο είναι η πόλη της μόδας.
+    exampleRu: Милан — город моды.
+
+  - el: Φλωρεντία
+    article: η
+    ru: Флоренция
+    pos: noun
+    number: singular
+    example: Η Φλωρεντία έχει πολλά μουσεία.
+    exampleRu: Во Флоренции много музеев.
+
+  - el: Σιένα
+    article: η
+    ru: Сиена
+    pos: noun
+    number: singular
+    example: Η Σιένα έχει μια μεγάλη πλατεία.
+    exampleRu: В Сиене большая площадь.
+
+  - el: Αγκόνα
+    article: η
+    ru: Анкона
+    pos: noun
+    number: singular
+    example: Το πλοίο πάει στην Αγκόνα.
+    exampleRu: Корабль идёт в Анкону.
+
+  - el: Τοσκάνη
+    article: η
+    ru: Тоскана
+    pos: noun
+    number: singular
+    example: Η Τοσκάνη έχει καλό κρασί.
+    exampleRu: В Тоскане хорошее вино.
+
+  - el: Στρασβούργο
+    article: το
+    ru: Страсбург
+    pos: noun
+    number: singular
+    example: Το Στρασβούργο είναι στη Γαλλία.
+    exampleRu: Страсбург находится во Франции.
+
+  - el: Μονπελιέ
+    article: το
+    ru: Монпелье
+    pos: noun
+    irregular: true
+    cases:
+      nom: [το Μονπελιέ, ~]
+      gen: [του Μονπελιέ, ~]
+      acc: [το Μονπελιέ, ~]
+    example: Σπουδάζει στο Μονπελιέ.
+    exampleRu: Он учится в Монпелье.
+
+  - el: Αμβέρσα
+    article: η
+    ru: Антверпен
+    pos: noun
+    number: singular
+    example: Η Αμβέρσα είναι στο Βέλγιο.
+    exampleRu: Антверпен находится в Бельгии.
+
+  - el: Άγκυρα
+    article: η
+    ru: Анкара
+    pos: noun
+    number: singular
+    example: Η Άγκυρα είναι η πρωτεύουσα της Τουρκίας.
+    exampleRu: Анкара — столица Турции.
+
+  - el: Κορυτσά
+    article: η
+    ru: Корча (город в Албании)
+    pos: noun
+    number: singular
+    example: Η Κορυτσά είναι στην Αλβανία.
+    exampleRu: Корча находится в Албании.
+
+  - el: Καισάρεια
+    article: η
+    ru: Кесария
+    pos: noun
+    number: singular
+    example: Ο Άγιος Βασίλης ήταν από την Καισάρεια.
+    exampleRu: Святой Василий был из Кесарии.
+
+  - el: Ιορδάνης
+    article: ο
+    ru: Иордан (река)
+    pos: noun
+    number: singular
+    example: Ο Χριστός βαπτίστηκε στον Ιορδάνη.
+    exampleRu: Христос крестился в Иордане.
+
+  - el: Αθηναίος
+    article: ο
+    ru: афинянин
+    pos: noun
+    example: Ο Νίκος είναι Αθηναίος.
+    exampleRu: Никос — афинянин.
+
+  - el: Αθηναία
+    article: η
+    ru: афинянка
+    pos: noun
+    cases:
+      gen: [~, των Αθηναίων]
+    example: Η Ελένη είναι Αθηναία.
+    exampleRu: Элени — афинянка.

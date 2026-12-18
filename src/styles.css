@@ -381,6 +381,8 @@ code { background: var(--surface-2); padding: 1px 5px; border-radius: 4px; font-
 }
 .chip.on { background: var(--accent-dim); border-color: var(--accent); color: var(--text); }
 
+.chip-count { margin-left: 6px; opacity: .65; font-size: .72rem; }
+
 .word-list { list-style: none; padding: 0; margin: 8px 0 0; }
 
 .word-row { border-bottom: 1px solid var(--line); }

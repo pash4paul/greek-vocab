@@ -4,6 +4,7 @@ import { CARD_KINDS, KIND_SHORT, cardKey } from '../types.ts';
 import { State, humanInterval, isLeech } from '../lib/scheduler.ts';
 import { normalizeLoose } from '../lib/greek.mjs';
 import { spokenForm } from '../lib/session.ts';
+import { OWN, lessonLabel, wordLessons } from '../lib/lessons.ts';
 import { speak, ttsAvailable } from '../lib/tts.ts';
 import { WordDetails } from './WordDetails.tsx';
 
@@ -21,6 +22,11 @@ export function WordList({ deck, progress }: { deck: Deck; progress: Progress })
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<Filter>('all');
   const [topic, setTopic] = useState<string>('');
+  // Открываем сразу на уроке, который учится: ради него сюда и заходят.
+  const [lesson, setLesson] = useState<string>(() => {
+    const on = progress.settings.enabledLessons ?? [];
+    return on.length === 1 ? on[0] : '';
+  });
   const [open, setOpen] = useState<string | null>(null);
 
   const rows = useMemo(() => {
@@ -30,6 +36,7 @@ export function WordList({ deck, progress }: { deck: Deck; progress: Progress })
       .map((w) => ({ word: w, cards: cardsOf(w, progress) }))
       .filter(({ word, cards }) => {
         if (topic && !word.topics.includes(topic)) return false;
+        if (lesson && !wordLessons(word).includes(lesson)) return false;
         if (filter !== 'all' && status(cards) !== filter) return false;
         if (!q && !qRu) return true;
         return (
@@ -37,7 +44,7 @@ export function WordList({ deck, progress }: { deck: Deck; progress: Progress })
           word.ru.toLowerCase().includes(qRu)
         );
       });
-  }, [deck, progress, query, filter, topic]);
+  }, [deck, progress, query, filter, topic, lesson]);
 
   return (
     <div className="words">
@@ -58,6 +65,17 @@ export function WordList({ deck, progress }: { deck: Deck; progress: Progress })
             onClick={() => setFilter(f)}
           >
             {label}
+          </button>
+        ))}
+      </div>
+
+      <div className="chips chips-scroll">
+        <button className={`chip ${lesson === '' ? 'on' : ''}`} onClick={() => setLesson('')}>
+          Все уроки
+        </button>
+        {[...deck.lessons, OWN].map((l) => (
+          <button key={l} className={`chip ${lesson === l ? 'on' : ''}`} onClick={() => setLesson(l)}>
+            {lessonLabel(l)}
           </button>
         ))}
       </div>

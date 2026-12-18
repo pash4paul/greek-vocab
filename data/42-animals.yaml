@@ -1,0 +1,245 @@
+topic: Животные
+lesson: "42"
+
+words:
+  - el: άλογο
+    article: το
+    ru: лошадь
+    pos: noun
+    example: Το άλογο τρέχει γρήγορα.
+    exampleRu: Лошадь бежит быстро.
+
+  - el: αγελάδα
+    article: η
+    ru: корова
+    pos: noun
+    cases:
+      gen: [~, των αγελάδων]
+    example: Η αγελάδα μας δίνει γάλα.
+    exampleRu: Корова даёт нам молоко.
+
+  - el: γουρούνι
+    article: το
+    ru: свинья
+    pos: noun
+    example: Στη φάρμα έχουν γουρούνια.
+    exampleRu: На ферме есть свиньи.
+
+  - el: πρόβατο
+    article: το
+    ru: овца
+    pos: noun
+    example: Τα πρόβατα τρώνε χορτάρι.
+    exampleRu: Овцы едят траву.
+
+  - el: κατσίκα
+    article: η
+    ru: коза
+    pos: noun
+    cases:
+      gen: [~, των κατσικών]
+    example: Το τυρί είναι από γάλα κατσίκας.
+    exampleRu: Сыр из козьего молока.
+
+  - el: γαϊδούρι
+    article: το
+    ru: осёл
+    pos: noun
+    irregular: true
+    cases:
+      gen: [του γαϊδουριού, των γαϊδουριών]
+    example: Στη Σαντορίνη έχει γαϊδούρια.
+    exampleRu: На Санторини есть ослы.
+
+  - el: κότα
+    article: η
+    ru: курица (птица)
+    pos: noun
+    cases:
+      gen: [~, των κοτών]
+    example: Η κότα κάνει αυγά.
+    exampleRu: Курица несёт яйца.
+
+  - el: κόκορας
+    article: ο
+    ru: петух
+    pos: noun
+    cases:
+      gen: [~, των κοκόρων]
+    example: Ο κόκορας φωνάζει κάθε πρωί.
+    exampleRu: Петух кричит каждое утро.
+
+  - el: πάπια
+    article: η
+    ru: утка
+    pos: noun
+    cases:
+      gen: [~, των παπιών]
+    example: Οι πάπιες κολυμπάνε στη λίμνη.
+    exampleRu: Утки плавают в озере.
+
+  - el: χήνα
+    article: η
+    ru: гусь
+    pos: noun
+    cases:
+      gen: [~, των χηνών]
+    example: Η χήνα είναι πιο μεγάλη από την πάπια.
+    exampleRu: Гусь больше утки.
+
+  - el: κουνέλι
+    article: το
+    ru: кролик
+    pos: noun
+    example: Το κουνέλι τρώει καρότα.
+    exampleRu: Кролик ест морковь.
+
+  - el: λαγός
+    article: ο
+    ru: заяц
+    pos: noun
+    example: Ο λαγός τρέχει πολύ γρήγορα.
+    exampleRu: Заяц бегает очень быстро.
+
+  - el: λύκος
+    article: ο
+    ru: волк
+    pos: noun
+    example: Ο λύκος ζει στο δάσος.
+    exampleRu: Волк живёт в лесу.
+
+  - el: αλεπού
+    article: η
+    ru: лиса
+    pos: noun
+    irregular: true
+    cases:
+      nom: [~, οι αλεπούδες]
+      gen: [της αλεπούς, των αλεπούδων]
+      acc: [την αλεπού, τις αλεπούδες]
+    forms:
+      plural: αλεπούδες
+    example: Η αλεπού είναι έξυπνο ζώο.
+    exampleRu: Лиса — умное животное.
+
+  - el: αρκούδα
+    article: η
+    ru: медведь
+    pos: noun
+    cases:
+      gen: [~, των αρκούδων]
+    example: Η αρκούδα κοιμάται τον χειμώνα.
+    exampleRu: Медведь спит зимой.
+
+  - el: λιοντάρι
+    article: το
+    ru: лев
+    pos: noun
+    example: Το λιοντάρι είναι ο βασιλιάς των ζώων.
+    exampleRu: Лев — царь зверей.
+
+  - el: τίγρη
+    article: η
+    ru: тигр
+    pos: noun
+    example: Η τίγρη είναι άγριο ζώο.
+    exampleRu: Тигр — дикое животное.
+
+  - el: ελέφαντας
+    article: ο
+    ru: слон
+    pos: noun
+    cases:
+      gen: [~, των ελεφάντων]
+    example: Ο ελέφαντας έχει μεγάλα αυτιά.
+    exampleRu: У слона большие уши.
+
+  - el: καμηλοπάρδαλη
+    article: η
+    ru: жираф
+    pos: noun
+    example: Η καμηλοπάρδαλη έχει μακρύ λαιμό.
+    exampleRu: У жирафа длинная шея.
+
+  - el: καμήλα
+    article: η
+    ru: верблюд
+    pos: noun
+    example: Η καμήλα ζει στην έρημο.
+    exampleRu: Верблюд живёт в пустыне.
+
+  - el: ζέβρα
+    article: η
+    ru: зебра (животное)
+    pos: noun
+    example: Η ζέβρα είναι άσπρη και μαύρη.
+    exampleRu: Зебра чёрно-белая.
+
+  - el: ιπποπόταμος
+    article: ο
+    ru: бегемот
+    pos: noun
+    example: Ο ιπποπόταμος είναι μέσα στο νερό.
+    exampleRu: Бегемот в воде.
+
+  - el: ρινόκερος
+    article: ο
+    ru: носорог
+    pos: noun
+    example: Ο ρινόκερος ζει στην Αφρική.
+    exampleRu: Носорог живёт в Африке.
+
+  - el: μαϊμού
+    article: η
+    ru: обезьяна (разговорное)
+    pos: noun
+    irregular: true
+    cases:
+      nom: [~, οι μαϊμούδες]
+      gen: [της μαϊμούς, των μαϊμούδων]
+      acc: [τη μαϊμού, τις μαϊμούδες]
+    forms:
+      plural: μαϊμούδες
+    example: Η μαϊμού τρώει μια μπανάνα.
+    exampleRu: Обезьяна ест банан.
+
+  - el: πίθηκος
+    article: ο
+    ru: обезьяна (книжное)
+    pos: noun
+    example: Ο πίθηκος ανεβαίνει στο δέντρο.
+    exampleRu: Обезьяна залезает на дерево.
+
+  - el: χιμπατζής
+    article: ο
+    ru: шимпанзе
+    pos: noun
+    irregular: true
+    cases:
+      nom: [~, οι χιμπατζήδες]
+      gen: [του χιμπατζή, των χιμπατζήδων]
+      acc: [τον χιμπατζή, τους χιμπατζήδες]
+    forms:
+      plural: χιμπατζήδες
+    example: Ο χιμπατζής είναι πολύ έξυπνος.
+    exampleRu: Шимпанзе очень умный.
+
+  - el: χελώνα
+    article: η
+    ru: черепаха
+    pos: noun
+    example: Η χελώνα περπατάει αργά.
+    exampleRu: Черепаха ходит медленно.
+
+  - el: κολιός
+    article: ο
+    ru: скумбрия
+    pos: noun
+    example: Κάθε πράγμα στον καιρό του και ο κολιός τον Αύγουστο.
+    exampleRu: Всему своё время, а скумбрии — в августе.
+
+  - el: τα άγρια ζώα
+    ru: дикие животные
+    pos: phrase
+    example: Τα άγρια ζώα ζουν στο δάσος.
+    exampleRu: Дикие животные живут в лесу.

@@ -140,5 +140,25 @@ eq(caseItems[0].word.id, 'spiti:noun', 'и это не слово с одним 
 eq(caseItems.every((i) => i.cell && i.cell.case !== 'gen'), 'true',
   'у каждой падежной карточки есть клетка, и она не родительная');
 
+console.log('Урок ограничивает новые слова, но не повторения');
+const inLesson = (id, lessons) => ({ ...verb, id, el: id, display: id, topics: ['Глаголы'], lessons });
+const lessonDeck = {
+  version: 1, builtFrom: [], topics: ['Глаголы'], lessons: ['3', '11', 'K2'],
+  words: [inLesson('a3', ['3']), inLesson('b11', ['11']), inLesson('cBoth', ['3', '11']),
+    inLesson('dOwn', undefined), inLesson('eDue', ['3'])],
+};
+const withLessons = (enabledLessons) => buildSession(lessonDeck, {
+  version: 1, cards: { 'eDue|recognize': { ...stale('eDue'), kind: 'recognize' } },
+  reviews: [], days: {}, settings: { ...DEFAULT_SETTINGS, enabledLessons },
+}, new Date('2026-07-30T10:00:00.000Z'), false);
+const introduced = (p) => p.items.filter((i) => i.type === 'intro').map((i) => i.word.id).sort().join();
+eq(introduced(withLessons(['11'])), 'b11,cBoth', 'новые — только из урока 11');
+eq(withLessons(['11']).dueCount, 1, 'повторение из урока 3 осталось');
+eq(introduced(withLessons(['11'])).includes('eDue'), 'false', 'начатое слово новым не считается');
+eq(introduced(withLessons(['3', '11'])), 'a3,b11,cBoth', 'два урока сразу');
+eq(introduced(withLessons(['own'])), 'dOwn', '«Мои слова» — те, у которых урока нет');
+eq(introduced(withLessons([])), 'a3,b11,cBoth,dOwn', 'ничего не отмечено — все');
+eq(introduced(withLessons(undefined)), 'a3,b11,cBoth,dOwn', 'старый прогресс без поля — тоже все');
+
 console.log(`\n${passed} проверок пройдено, ${failed} провалено`);
 process.exit(failed ? 1 : 0);

@@ -3,6 +3,7 @@ import type {
 } from '../types.ts';
 import { CASES, CASE_LABEL, cardKey } from '../types.ts';
 import { isGraduated } from './scheduler.ts';
+import { lessonAllowed, wordLessons } from './lessons.ts';
 import { normalizeLoose } from './greek.mjs';
 
 /**
@@ -205,11 +206,13 @@ export function buildSession(
     }
   }
 
-  // 3. Совсем новые слова: знакомство + первая карточка.
+  // 3. Совсем новые слова: знакомство + первая карточка. Фильтр по урокам
+  //    действует только здесь — начатые слова повторяются при любом уроке.
   const newBudget = Math.max(0, settings.newWordsPerDay - today.newWords);
   const newUnits: QueueItem[][] = [];
   for (const word of words) {
     if (newUnits.length >= newBudget) break;
+    if (!lessonAllowed(word, settings)) continue;
     const started = LADDER.some((k) => cards[cardKey(word.id, k)]);
     if (started) continue;
     const first = unlockedKinds(word, cards, settings, ttsAvailable)[0];
@@ -250,6 +253,23 @@ function interleave(reviews: QueueItem[], units: QueueItem[][]): QueueItem[] {
   }
   while (ri < reviews.length) out.push(reviews[ri++]);
   return out;
+}
+
+/** Сколько ещё не начатых слов в каждом уроке. */
+export function unstartedByLesson(deck: Deck, cards: Record<string, StoredCard>): Map<string, number> {
+  const out = new Map<string, number>();
+  for (const w of deck.words) {
+    if (LADDER.some((k) => cards[cardKey(w.id, k)])) continue;
+    for (const l of wordLessons(w)) out.set(l, (out.get(l) ?? 0) + 1);
+  }
+  return out;
+}
+
+/** Не начатые слова, которые пропускают выбранные уроки и темы. */
+export function countUnstarted(deck: Deck, progress: Progress): number {
+  const { cards, settings } = progress;
+  return deck.words.filter((w) => topicAllowed(w, settings) && lessonAllowed(w, settings)
+    && !LADDER.some((k) => cards[cardKey(w.id, k)])).length;
 }
 
 /** Дешёвый подсчёт для главного экрана — без сборки самой очереди. */

@@ -79,3 +79,73 @@ words:
     pos: noun
     example: Τρίβω το τυρί στον τρίφτη.
     exampleRu: Я тру сыр на тёрке.
+
+  - el: φλιτζάνι
+    article: το
+    ru: чашка (кофейная, чайная)
+    pos: noun
+    example: Ένα φλιτζάνι ζάχαρη.
+    exampleRu: Одна чашка сахара.
+
+  - el: μπολ
+    article: το
+    ru: миска
+    pos: noun
+    irregular: true
+    cases:
+      nom: [το μπολ, τα μπολ]
+      gen: [του μπολ, των μπολ]
+      acc: [το μπολ, τα μπολ]
+    forms:
+      plural: μπολ
+    example: Βάζω τη σαλάτα σε ένα μπολ.
+    exampleRu: Я кладу салат в миску.
+
+  - el: πιατέλα
+    article: η
+    ru: блюдо (сервировочное)
+    pos: noun
+    example: Βάλε τα ψάρια στην πιατέλα.
+    exampleRu: Положи рыбу на блюдо.
+
+  - el: κατσαρόλα
+    article: η
+    ru: кастрюля
+    pos: noun
+    example: Η σούπα είναι στην κατσαρόλα.
+    exampleRu: Суп в кастрюле.
+
+  - el: ταψί
+    article: το
+    ru: противень
+    pos: noun
+    example: Βάζω το ταψί στον φούρνο.
+    exampleRu: Я ставлю противень в духовку.
+
+  - el: σουρωτήρι
+    article: το
+    ru: дуршлаг, ситечко
+    pos: noun
+    example: Ρίχνω τα μακαρόνια στο σουρωτήρι.
+    exampleRu: Я откидываю макароны на дуршлаг.
+
+  - el: σταμνί
+    article: το
+    ru: глиняный кувшин
+    pos: noun
+    example: Το νερό στο σταμνί είναι δροσερό.
+    exampleRu: Вода в кувшине прохладная.
+
+  - el: μίξερ
+    article: το
+    ru: миксер
+    pos: noun
+    irregular: true
+    cases:
+      nom: [το μίξερ, τα μίξερ]
+      gen: [του μίξερ, των μίξερ]
+      acc: [το μίξερ, τα μίξερ]
+    forms:
+      plural: μίξερ
+    example: Χτυπάω τα αυγά με το μίξερ.
+    exampleRu: Я взбиваю яйца миксером.

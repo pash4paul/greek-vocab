@@ -45,6 +45,25 @@ function loadWiktionary() {
   }
 }
 const WIKTIONARY = loadWiktionary();
+
+/**
+ * В каких уроках учебника встречается слово: id → коды. Взято из указателя
+ * учебника (pdf). Отдельный файл, а не поле в yaml, потому что покрывает почти
+ * весь словарь разом; новому слову урок можно вписать и ключом `lessons` —
+ * он главнее.
+ *
+ * «1»…«25» — уроки, «K1»…«K3» — тексты для чтения, «P1»…«P3» — традиции.
+ */
+const LESSON_CODE = /^(?:[1-9]|1\d|2[0-5]|[KP][1-3])$/;
+const lessonRank = (c) => (/^\d/.test(c) ? Number(c) : (c[0] === 'K' ? 100 : 200) + Number(c[1]));
+const LESSONS_FILE = 'lessons.json';
+let LESSONS = {};
+try {
+  LESSONS = JSON.parse(readFileSync(join(DATA_DIR, LESSONS_FILE), 'utf8'));
+} catch (e) {
+  // Без файла словарь рабочий, но фильтр по урокам пуст — молчать об этом нельзя.
+  console.warn(`  ! ${LESSONS_FILE}: не читается — ${e.message}`);
+}
 let fromWiktionary = 0;
 
 const errors = [];
@@ -204,6 +223,13 @@ function buildWord(file, topic, lesson, raw, index) {
     singular = true;
   }
 
+  const lessons = (raw.lessons != null ? [raw.lessons].flat() : LESSONS[id] ?? []).map(String);
+  const badLesson = lessons.find((c) => !LESSON_CODE.test(c));
+  if (badLesson) {
+    err(file, el, `урок «${badLesson}»: допустимы 1–25, K1–K3 (тексты), P1–P3 (традиции)`);
+    return null;
+  }
+
   const irregular = raw.irregular === true;
   const declension = applyMorphology(
     file, el, stem, display, pos, article, forms, irregular, raw.cases, id, singular,
@@ -233,6 +259,7 @@ function buildWord(file, topic, lesson, raw, index) {
     topic,
     topics,
     lesson,
+    lessons: lessons.length ? lessons : undefined,
     tags: Array.isArray(raw.tags) ? raw.tags.map(String) : [],
   };
 }
@@ -514,6 +541,11 @@ function main() {
     });
   }
 
+  // Сменился id или слово удалили — привязка молча пропала бы.
+  for (const id of Object.keys(LESSONS)) {
+    if (!seen.has(id)) warn(LESSONS_FILE, id, 'такого слова в словаре нет');
+  }
+
   for (const [a, b] of ambiguousTranslations(words)) {
     warn(
       seen.get(a.id).file, a.el,
@@ -536,7 +568,9 @@ function main() {
 
   // Сначала темы файлов по порядку, затем дополнительные, вроде «Неправильных глаголов».
   const topics = [...new Set([...words.map((w) => w.topic), ...words.flatMap((w) => w.topics)])];
-  const deck = { version: 1, builtFrom: docs.map((d) => d.file), topics, words };
+  const lessons = [...new Set(words.flatMap((w) => w.lessons ?? []))]
+    .sort((a, b) => lessonRank(a) - lessonRank(b));
+  const deck = { version: 1, builtFrom: docs.map((d) => d.file), topics, lessons, words };
 
   if (!CHECK_ONLY) {
     mkdirSync(dirname(OUT_FILE), { recursive: true });
@@ -559,6 +593,8 @@ function main() {
   if (mismatches.length) {
     console.log(`  расхождений с правилами: ${mismatches.length} — см. выше`);
   }
+  const withLesson = words.filter((w) => w.lessons).length;
+  console.log(`  привязано к урокам: ${withLesson}, своих слов: ${words.length - withLesson}`);
   const verbs = words.filter((w) => w.pos === 'verb').length;
   if (verbs) {
     console.log(

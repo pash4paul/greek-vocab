@@ -93,3 +93,84 @@ words:
       aorist: ζέστανα
     example: Ζεσταίνω τη σούπα.
     exampleRu: Я грею суп.
+
+  - el: γέμιση
+    article: η
+    ru: начинка
+    pos: noun
+    example: Η γέμιση έχει ρύζι και κιμά.
+    exampleRu: В начинке рис и фарш.
+
+  - el: ζύμη
+    article: η
+    ru: тесто
+    pos: noun
+    example: Η ζύμη είναι έτοιμη.
+    exampleRu: Тесто готово.
+
+  - el: ζυμώνω
+    ru: месить (тесто)
+    pos: verb
+    forms:
+      aorist: ζύμωσα
+    example: Η γιαγιά ζυμώνει το ψωμί.
+    exampleRu: Бабушка месит тесто для хлеба.
+
+  - el: μείγμα
+    article: το
+    ru: смесь
+    pos: noun
+    note: пишется и μίγμα
+    example: Βάζω το μείγμα στον φούρνο.
+    exampleRu: Я ставлю смесь в духовку.
+
+  - el: κρόκος
+    article: ο
+    ru: желток
+    pos: noun
+    example: Χτυπάμε τους κρόκους με τη ζάχαρη.
+    exampleRu: Взбиваем желтки с сахаром.
+
+  - el: κομματάκι
+    article: το
+    ru: кусочек
+    pos: noun
+    example: Κόβω το τυρί σε κομματάκια.
+    exampleRu: Я режу сыр на кусочки.
+
+  - el: μπαλάκι
+    article: το
+    ru: шарик; мячик
+    pos: noun
+    example: Φτιάχνουμε μικρά μπαλάκια με τη ζύμη.
+    exampleRu: Делаем из теста маленькие шарики.
+
+  - el: ροδέλα
+    article: η
+    ru: кружок, колечко (нарезка)
+    pos: noun
+    example: Κόβω το κρεμμύδι σε ροδέλες.
+    exampleRu: Я режу лук кольцами.
+
+  - el: εκτέλεση
+    article: η
+    ru: приготовление (в рецепте); исполнение
+    pos: noun
+    example: Τα υλικά και η εκτέλεση της συνταγής.
+    exampleRu: Ингредиенты и приготовление.
+
+  - el: σοτάρω
+    ru: обжаривать
+    pos: verb
+    forms:
+      aorist: σόταρα
+    example: Σοτάρω το κρεμμύδι στο λάδι.
+    exampleRu: Я обжариваю лук в масле.
+
+  - el: ψήνω
+    ru: печь, жарить (на огне, в духовке)
+    pos: verb
+    forms:
+      aorist: έψησα
+    example: Ψήνω το κρέας στον φούρνο.
+    exampleRu: Я запекаю мясо в духовке.

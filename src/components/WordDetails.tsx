@@ -2,6 +2,7 @@ import type { Word } from '../types.ts';
 import { CASES, CASE_SHORT } from '../types.ts';
 import { speak, ttsAvailable } from '../lib/tts.ts';
 import { spokenForm } from '../lib/session.ts';
+import { lessonLabel } from '../lib/lessons.ts';
 
 /**
  * Падежная таблица. В свёрнутом виде показывает только те падежи, форма
@@ -128,6 +129,7 @@ export function WordDetails({
         <span className="pos">{POS_LABEL[word.pos]}</span>
         {word.irregular && <span className="irregular-chip">неправильное</span>}
         <span className="topic-chip">{word.topic}</span>
+        {word.lessons?.map((l) => <span key={l} className="topic-chip">{lessonLabel(l)}</span>)}
         {ttsAvailable() && (
           <button className="icon-btn" onClick={() => speak(spokenForm(word), rate)} aria-label="Прослушать">
             🔊

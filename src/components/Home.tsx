@@ -2,7 +2,8 @@ import { useMemo } from 'react';
 import type { Deck, Progress } from '../types.ts';
 import { CARD_KINDS, cardKey } from '../types.ts';
 import { State } from '../lib/scheduler.ts';
-import { dayKey } from '../lib/session.ts';
+import { countUnstarted, dayKey } from '../lib/session.ts';
+import { lessonLabel } from '../lib/lessons.ts';
 
 interface Counts {
   due: number;
@@ -31,6 +32,8 @@ export function Home({
   }, [deck, progress]);
 
   const nothingToDo = counts.total === 0;
+  const lessons = progress.settings.enabledLessons ?? [];
+  const left = useMemo(() => countUnstarted(deck, progress), [deck, progress]);
 
   return (
     <div className="home">
@@ -60,7 +63,13 @@ export function Home({
           {nothingToDo ? 'На сегодня всё' : `Заниматься · ${counts.total}`}
         </button>
 
-        {nothingToDo && (
+        {lessons.length > 0 && (
+          <p className="muted small">
+            Новые слова: {lessons.map(lessonLabel).join(', ')} ·{' '}
+            {left > 0 ? `не начато ${left}` : 'все начаты, выбери следующий урок в настройках'}
+          </p>
+        )}
+        {nothingToDo && (left > 0 || !lessons.length) && (
           <p className="muted small">
             Все повторения сделаны, дневной лимит новых слов исчерпан.
             Хочешь больше — подними лимит в настройках.

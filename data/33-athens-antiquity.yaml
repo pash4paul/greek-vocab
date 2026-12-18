@@ -217,3 +217,92 @@ words:
     note: сокращённо μ.Χ.; до нашей эры — προ Χριστού, π.Χ.
     example: Η πόλη χτίστηκε τον 2ο αιώνα μετά Χριστόν.
     exampleRu: Город был построен во II веке нашей эры.
+
+  - el: πολιτισμός
+    article: ο
+    ru: культура, цивилизация
+    pos: noun
+    example: Μου αρέσει ο ελληνικός πολιτισμός.
+    exampleRu: Мне нравится греческая культура.
+
+  - el: Υπουργείο Πολιτισμού
+    article: το
+    ru: Министерство культуры
+    pos: noun
+    number: singular
+    irregular: true
+    cases:
+      gen: [του Υπουργείου Πολιτισμού, ~]
+      acc: [το Υπουργείο Πολιτισμού, ~]
+    example: Δουλεύει στο Υπουργείο Πολιτισμού.
+    exampleRu: Она работает в Министерстве культуры.
+
+  - el: θησαυρός
+    article: ο
+    ru: сокровище, клад
+    pos: noun
+    example: Βρήκαν έναν αρχαίο θησαυρό.
+    exampleRu: Нашли древний клад.
+
+  - el: επίγραμμα
+    article: το
+    ru: эпиграмма, надпись
+    pos: noun
+    example: Στον τάφο υπάρχει ένα επίγραμμα.
+    exampleRu: На гробнице есть надпись.
+
+  - el: πόλεμος
+    article: ο
+    ru: война
+    pos: noun
+    example: Ο πόλεμος τελείωσε.
+    exampleRu: Война закончилась.
+
+  - el: ειρήνη
+    article: η
+    ru: мир (не война)
+    pos: noun
+    example: Όλοι θέλουμε ειρήνη.
+    exampleRu: Все мы хотим мира.
+
+  - el: Δήμητρα
+    article: η
+    ru: Деметра (древнегреческая богиня)
+    pos: noun
+    number: singular
+    note: это и обычное женское имя
+    example: Η Δήμητρα είναι η θεά της γεωργίας.
+    exampleRu: Деметра — богиня земледелия.
+
+  - el: Μήδεια
+    article: η
+    ru: Медея
+    pos: noun
+    number: singular
+    example: Είδαμε τη «Μήδεια» στην Επίδαυρο.
+    exampleRu: Мы посмотрели «Медею» в Эпидавре.
+
+  - el: Ναπολέοντας
+    article: ο
+    ru: Наполеон
+    pos: noun
+    number: singular
+    example: Ο Ναπολέοντας ήταν Γάλλος.
+    exampleRu: Наполеон был французом.
+
+  - el: Βυζάντιο
+    article: το
+    ru: Византия
+    pos: noun
+    number: singular
+    example: Διαβάζω για το Βυζάντιο.
+    exampleRu: Я читаю о Византии.
+
+  - el: θεά
+    id: thea-boginya
+    article: η
+    ru: богиня
+    pos: noun
+    note: "не путать с θέα — вид (из окна)"
+    example: Η Αθηνά είναι η θεά της σοφίας.
+    exampleRu: Афина — богиня мудрости.

@@ -1,6 +1,6 @@
 {
   "source": "el.wiktionary.org",
-  "fetchedWords": 224,
+  "fetchedWords": 308,
   "cells": {
     "fili:noun": {
       "gen": [
@@ -1836,6 +1836,842 @@
       "voc": [
         null,
         "υποστηρίξεις"
+      ]
+    },
+    "krevatokamara:noun": {
+      "gen": [
+        null,
+        "των κρεβατοκαμαρών"
+      ]
+    },
+    "skoypa:noun": {
+      "gen": [
+        null,
+        "των σκουπών"
+      ]
+    },
+    "mana:noun": {
+      "gen": [
+        null,
+        null
+      ]
+    },
+    "koympara:noun": {
+      "gen": [
+        null,
+        "των κουμπαρών"
+      ]
+    },
+    "symmathitria:noun": {
+      "gen": [
+        null,
+        "των συμμαθητριών"
+      ]
+    },
+    "gennisi:noun": {
+      "nom": [
+        null,
+        "οι γεννήσεις"
+      ],
+      "gen": [
+        null,
+        "των γεννήσεων"
+      ],
+      "acc": [
+        null,
+        "τις γεννήσεις"
+      ],
+      "voc": [
+        null,
+        "γεννήσεις"
+      ]
+    },
+    "pinakida:noun": {
+      "gen": [
+        null,
+        "των πινακίδων"
+      ]
+    },
+    "vitrina:noun": {
+      "gen": [
+        null,
+        "των βιτρινών"
+      ]
+    },
+    "ergatria:noun": {
+      "gen": [
+        null,
+        "των εργατριών"
+      ]
+    },
+    "kathigitria:noun": {
+      "gen": [
+        null,
+        "των καθηγητριών"
+      ]
+    },
+    "paroysiastria:noun": {
+      "gen": [
+        null,
+        "των παρουσιαστριών"
+      ]
+    },
+    "syntaxi:noun": {
+      "nom": [
+        null,
+        "οι συντάξεις"
+      ],
+      "gen": [
+        null,
+        "των συντάξεων"
+      ],
+      "acc": [
+        null,
+        "τις συντάξεις"
+      ],
+      "voc": [
+        null,
+        "συντάξεις"
+      ]
+    },
+    "prospatheia:noun": {
+      "gen": [
+        null,
+        "των προσπαθειών"
+      ]
+    },
+    "apantisi:noun": {
+      "nom": [
+        null,
+        "οι απαντήσεις"
+      ],
+      "gen": [
+        null,
+        "των απαντήσεων"
+      ],
+      "acc": [
+        null,
+        "τις απαντήσεις"
+      ],
+      "voc": [
+        null,
+        "απαντήσεις"
+      ]
+    },
+    "selida:noun": {
+      "gen": [
+        null,
+        "των σελίδων"
+      ]
+    },
+    "ypotrofia:noun": {
+      "gen": [
+        null,
+        "των υποτροφιών"
+      ]
+    },
+    "syzitisi:noun": {
+      "nom": [
+        null,
+        "οι συζητήσεις"
+      ],
+      "gen": [
+        null,
+        "των συζητήσεων"
+      ],
+      "acc": [
+        null,
+        "τις συζητήσεις"
+      ],
+      "voc": [
+        null,
+        "συζητήσεις"
+      ]
+    },
+    "syntomografia:noun": {
+      "gen": [
+        null,
+        "των συντομογραφιών"
+      ]
+    },
+    "technologia:noun": {
+      "gen": [
+        null,
+        "των τεχνολογιών"
+      ]
+    },
+    "epikoinonia:noun": {
+      "gen": [
+        null,
+        "των επικοινωνιών"
+      ]
+    },
+    "enimerosi:noun": {
+      "nom": [
+        null,
+        "οι ενημερώσεις"
+      ],
+      "gen": [
+        null,
+        "των ενημερώσεων"
+      ],
+      "acc": [
+        null,
+        "τις ενημερώσεις"
+      ],
+      "voc": [
+        null,
+        "ενημερώσεις"
+      ]
+    },
+    "fotografia:noun": {
+      "gen": [
+        null,
+        "των φωτογραφιών"
+      ]
+    },
+    "antlia:noun": {
+      "gen": [
+        null,
+        "των αντλιών"
+      ]
+    },
+    "ekdilosi:noun": {
+      "nom": [
+        null,
+        "οι εκδηλώσεις"
+      ],
+      "gen": [
+        null,
+        "των εκδηλώσεων"
+      ],
+      "acc": [
+        null,
+        "τις εκδηλώσεις"
+      ],
+      "voc": [
+        null,
+        "εκδηλώσεις"
+      ]
+    },
+    "diaskedasi:noun": {
+      "nom": [
+        null,
+        "οι διασκεδάσεις"
+      ],
+      "gen": [
+        null,
+        "των διασκεδάσεων"
+      ],
+      "acc": [
+        null,
+        "τις διασκεδάσεις"
+      ],
+      "voc": [
+        null,
+        "διασκεδάσεις"
+      ]
+    },
+    "choreytria:noun": {
+      "gen": [
+        null,
+        "των χορευτριών"
+      ]
+    },
+    "synthetria:noun": {
+      "gen": [
+        null,
+        "των συνθετριών"
+      ]
+    },
+    "poiitria:noun": {
+      "gen": [
+        null,
+        "των ποιητριών"
+      ]
+    },
+    "koykla:noun": {
+      "gen": [
+        null,
+        "των κουκλών"
+      ]
+    },
+    "svoyra:noun": {
+      "gen": [
+        null,
+        "των σβουρών"
+      ]
+    },
+    "pipa:noun": {
+      "gen": [
+        null,
+        "των πιπών"
+      ]
+    },
+    "limni:noun": {
+      "nom": [
+        null,
+        "οι λίμνες"
+      ],
+      "gen": [
+        null,
+        "των λιμνών"
+      ],
+      "acc": [
+        null,
+        "τις λίμνες"
+      ],
+      "voc": [
+        null,
+        "λίμνες"
+      ]
+    },
+    "pyxida:noun": {
+      "gen": [
+        null,
+        "των πυξίδων"
+      ]
+    },
+    "dysi:noun": {
+      "nom": [
+        null,
+        "οι δύσεις"
+      ],
+      "gen": [
+        null,
+        "των δύσεων"
+      ],
+      "acc": [
+        null,
+        "τις δύσεις"
+      ],
+      "voc": [
+        null,
+        "δύσεις"
+      ]
+    },
+    "kalntera:noun": {
+      "gen": [
+        null,
+        "των καλντερών"
+      ]
+    },
+    "epitychia:noun": {
+      "gen": [
+        null,
+        "των επιτυχιών"
+      ]
+    },
+    "eytychia:noun": {
+      "gen": [
+        null,
+        "των ευτυχιών"
+      ]
+    },
+    "emfanisi:noun": {
+      "nom": [
+        null,
+        "οι εμφανίσεις"
+      ],
+      "gen": [
+        null,
+        "των εμφανίσεων"
+      ],
+      "acc": [
+        null,
+        "τις εμφανίσεις"
+      ],
+      "voc": [
+        null,
+        "εμφανίσεις"
+      ]
+    },
+    "peroyka:noun": {
+      "gen": [
+        null,
+        "των περουκών"
+      ]
+    },
+    "dexiosi:noun": {
+      "nom": [
+        null,
+        "οι δεξιώσεις"
+      ],
+      "gen": [
+        null,
+        "των δεξιώσεων"
+      ],
+      "acc": [
+        null,
+        "τις δεξιώσεις"
+      ],
+      "voc": [
+        null,
+        "δεξιώσεις"
+      ]
+    },
+    "vaptisi:noun": {
+      "nom": [
+        null,
+        "οι βαπτίσεις"
+      ],
+      "gen": [
+        null,
+        "των βαπτίσεων"
+      ],
+      "acc": [
+        null,
+        "τις βαπτίσεις"
+      ],
+      "voc": [
+        null,
+        "βαπτίσεις"
+      ]
+    },
+    "kolympithra:noun": {
+      "gen": [
+        null,
+        "των κολυμπηθρών"
+      ]
+    },
+    "kideia:noun": {
+      "gen": [
+        null,
+        "των κηδειών"
+      ]
+    },
+    "fatni:noun": {
+      "nom": [
+        null,
+        "οι φάτνες"
+      ],
+      "acc": [
+        null,
+        "τις φάτνες"
+      ],
+      "voc": [
+        null,
+        "φάτνες"
+      ]
+    },
+    "oikodespoina:noun": {
+      "gen": [
+        null,
+        "των οικοδεσποινών"
+      ]
+    },
+    "zaketa:noun": {
+      "gen": [
+        null,
+        "των ζακετών"
+      ]
+    },
+    "pitzama:noun": {
+      "gen": [
+        null,
+        "των πιτζαμών"
+      ]
+    },
+    "sola:noun": {
+      "gen": [
+        null,
+        "των σολών"
+      ]
+    },
+    "karfitsa:noun": {
+      "gen": [
+        null,
+        "των καρφιτσών"
+      ]
+    },
+    "katsarola:noun": {
+      "gen": [
+        null,
+        "των κατσαρολών"
+      ]
+    },
+    "asfaleia:noun": {
+      "gen": [
+        null,
+        "των ασφαλειών"
+      ]
+    },
+    "stagona:noun": {
+      "gen": [
+        null,
+        "των σταγόνων"
+      ]
+    },
+    "valitsa:noun": {
+      "gen": [
+        null,
+        "των βαλιτσών"
+      ]
+    },
+    "toyristria:noun": {
+      "gen": [
+        null,
+        "των τουριστριών"
+      ]
+    },
+    "agapi:noun": {
+      "nom": [
+        null,
+        "οι αγάπες"
+      ],
+      "acc": [
+        null,
+        "τις αγάπες"
+      ],
+      "voc": [
+        null,
+        "αγάπες"
+      ]
+    },
+    "ftochia:noun": {
+      "gen": [
+        null,
+        "των φτωχιών"
+      ]
+    },
+    "arnisi:noun": {
+      "nom": [
+        null,
+        "οι αρνήσεις"
+      ],
+      "gen": [
+        null,
+        "των αρνήσεων"
+      ],
+      "acc": [
+        null,
+        "τις αρνήσεις"
+      ],
+      "voc": [
+        null,
+        "αρνήσεις"
+      ]
+    },
+    "diastasi:noun": {
+      "nom": [
+        null,
+        "οι διαστάσεις"
+      ],
+      "gen": [
+        null,
+        "των διαστάσεων"
+      ],
+      "acc": [
+        null,
+        "τις διαστάσεις"
+      ],
+      "voc": [
+        null,
+        "διαστάσεις"
+      ]
+    },
+    "gripi:noun": {
+      "nom": [
+        null,
+        "οι γρίπες"
+      ],
+      "acc": [
+        null,
+        "τις γρίπες"
+      ],
+      "voc": [
+        null,
+        "γρίπες"
+      ]
+    },
+    "pneymonia:noun": {
+      "gen": [
+        null,
+        "των πνευμονιών"
+      ]
+    },
+    "epidimia:noun": {
+      "gen": [
+        null,
+        "των επιδημιών"
+      ]
+    },
+    "piesi:noun": {
+      "nom": [
+        null,
+        "οι πιέσεις"
+      ],
+      "gen": [
+        null,
+        "των πιέσεων"
+      ],
+      "acc": [
+        null,
+        "τις πιέσεις"
+      ],
+      "voc": [
+        null,
+        "πιέσεις"
+      ]
+    },
+    "vitamini:noun": {
+      "nom": [
+        null,
+        "οι βιταμίνες"
+      ],
+      "gen": [
+        null,
+        "των βιταμινών"
+      ],
+      "acc": [
+        null,
+        "τις βιταμίνες"
+      ],
+      "voc": [
+        null,
+        "βιταμίνες"
+      ]
+    },
+    "gemisi:noun": {
+      "nom": [
+        null,
+        "οι γεμίσεις"
+      ],
+      "gen": [
+        null,
+        "των γεμίσεων"
+      ],
+      "acc": [
+        null,
+        "τις γεμίσεις"
+      ],
+      "voc": [
+        null,
+        "γεμίσεις"
+      ]
+    },
+    "zymi:noun": {
+      "nom": [
+        null,
+        "οι ζύμες"
+      ],
+      "gen": [
+        null,
+        "των ζυμών"
+      ],
+      "acc": [
+        null,
+        "τις ζύμες"
+      ],
+      "voc": [
+        null,
+        "ζύμες"
+      ]
+    },
+    "rodela:noun": {
+      "gen": [
+        null,
+        "των ροδελών"
+      ]
+    },
+    "ektelesi:noun": {
+      "nom": [
+        null,
+        "οι εκτελέσεις"
+      ],
+      "gen": [
+        null,
+        "των εκτελέσεων"
+      ],
+      "acc": [
+        null,
+        "τις εκτελέσεις"
+      ],
+      "voc": [
+        null,
+        "εκτελέσεις"
+      ]
+    },
+    "tigri:noun": {
+      "nom": [
+        null,
+        "οι τίγρεις"
+      ],
+      "gen": [
+        null,
+        "των τίγρεων"
+      ],
+      "acc": [
+        null,
+        "τις τίγρεις"
+      ],
+      "voc": [
+        null,
+        "τίγρεις"
+      ]
+    },
+    "chelona:noun": {
+      "gen": [
+        null,
+        "των χελώνων"
+      ]
+    },
+    "mesi:noun": {
+      "nom": [
+        null,
+        "οι μέσες"
+      ],
+      "acc": [
+        null,
+        "τις μέσες"
+      ],
+      "voc": [
+        null,
+        "μέσες"
+      ]
+    },
+    "zacharoplastria:noun": {
+      "gen": [
+        null,
+        "των ζαχαροπλαστριών"
+      ]
+    },
+    "gymnastria:noun": {
+      "gen": [
+        null,
+        "των γυμναστριών"
+      ]
+    },
+    "fantasia:noun": {
+      "gen": [
+        null,
+        "των φαντασιών"
+      ]
+    },
+    "istoselida:noun": {
+      "gen": [
+        null,
+        "των ιστοσελίδων"
+      ]
+    },
+    "protagonistria:noun": {
+      "gen": [
+        null,
+        "των πρωταγωνιστριών"
+      ]
+    },
+    "skinothetria:noun": {
+      "gen": [
+        null,
+        "των σκηνοθετριών"
+      ]
+    },
+    "ektimisi:noun": {
+      "nom": [
+        null,
+        "οι εκτιμήσεις"
+      ],
+      "gen": [
+        null,
+        "των εκτιμήσεων"
+      ],
+      "acc": [
+        null,
+        "τις εκτιμήσεις"
+      ],
+      "voc": [
+        null,
+        "εκτιμήσεις"
+      ]
+    },
+    "tychi:noun": {
+      "nom": [
+        null,
+        "οι τύχες"
+      ],
+      "gen": [
+        null,
+        "των τυχών"
+      ],
+      "acc": [
+        null,
+        "τις τύχες"
+      ],
+      "voc": [
+        null,
+        "τύχες"
+      ]
+    },
+    "proposi:noun": {
+      "nom": [
+        null,
+        "οι προπόσεις"
+      ],
+      "gen": [
+        null,
+        "των προπόσεων"
+      ],
+      "acc": [
+        null,
+        "τις προπόσεις"
+      ],
+      "voc": [
+        null,
+        "προπόσεις"
+      ]
+    },
+    "anastasi:noun": {
+      "nom": [
+        null,
+        "οι αναστάσεις"
+      ],
+      "gen": [
+        null,
+        "των αναστάσεων"
+      ],
+      "acc": [
+        null,
+        "τις αναστάσεις"
+      ],
+      "voc": [
+        null,
+        "αναστάσεις"
+      ]
+    },
+    "synecheia:noun": {
+      "gen": [
+        null,
+        "των συνεχειών"
+      ]
+    },
+    "estia:noun": {
+      "gen": [
+        null,
+        "των εστιών"
+      ]
+    },
+    "kamilopardali:noun": {
+      "nom": [
+        null,
+        "οι καμηλοπαρδάλεις"
+      ],
+      "gen": [
+        null,
+        "των καμηλοπαρδάλεων"
+      ],
+      "acc": [
+        null,
+        "τις καμηλοπαρδάλεις"
+      ],
+      "voc": [
+        null,
+        "καμηλοπαρδάλεις"
+      ]
+    },
+    "kamila:noun": {
+      "gen": [
+        null,
+        "των καμηλών"
       ]
     }
   }

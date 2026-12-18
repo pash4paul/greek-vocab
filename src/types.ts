@@ -68,6 +68,8 @@ export interface Word {
   /** Все темы слова: тема файла плюс дополнительные (глаголы — ещё и в «Базовых глаголах») */
   topics: string[];
   lesson?: string;
+  /** Уроки учебника, где встречается слово; нет — слово своё. Коды — в lib/lessons.ts */
+  lessons?: string[];
   tags: string[];
 }
 
@@ -75,6 +77,8 @@ export interface Deck {
   version: number;
   builtFrom: string[];
   topics: string[];
+  /** Все встречающиеся коды уроков по порядку */
+  lessons: string[];
   words: Word[];
 }
 
@@ -149,6 +153,8 @@ export interface Settings {
   autoPlayAudio: boolean;
   /** пустой массив — все темы */
   enabledTopics: string[];
+  /** Из каких уроков брать НОВЫЕ слова; пустой массив — из всех. На повторения не влияет */
+  enabledLessons: string[];
   requestRetention: number;
 }
 
@@ -176,6 +182,7 @@ export const DEFAULT_SETTINGS: Settings = {
   ttsRate: 0.85,
   autoPlayAudio: true,
   enabledTopics: [],
+  enabledLessons: [],
   requestRetention: 0.9,
 };
 

@@ -523,3 +523,70 @@ words:
     note: η φιάλη — бутыль, баллон
     example: Πίνω μόνο εμφιαλωμένο νερό.
     exampleRu: Я пью только бутилированную воду.
+
+  - el: ελαιόλαδο
+    article: το
+    ru: оливковое масло
+    pos: noun
+    example: Βάζω ελαιόλαδο στη σαλάτα.
+    exampleRu: Я добавляю оливковое масло в салат.
+
+  - el: ρίγανη
+    article: η
+    ru: орегано
+    pos: noun
+    number: singular
+    example: Βάλε λίγη ρίγανη στη φέτα.
+    exampleRu: Посыпь фету орегано.
+
+  - el: μπαχαρικό
+    article: το
+    ru: специя, пряность
+    pos: noun
+    example: Το φαγητό έχει πολλά μπαχαρικά.
+    exampleRu: В еде много специй.
+
+  - el: σιρόπι
+    article: το
+    ru: сироп
+    pos: noun
+    example: Παίρνω σιρόπι για τον βήχα.
+    exampleRu: Я принимаю сироп от кашля.
+
+  - el: ζάχαρη άχνη
+    article: η
+    ru: сахарная пудра
+    pos: noun
+    number: singular
+    irregular: true
+    cases:
+      gen: [της ζάχαρης άχνης, ~]
+      acc: [τη ζάχαρη άχνη, ~]
+    example: Βάζω ζάχαρη άχνη στους κουραμπιέδες.
+    exampleRu: Я посыпаю курабьедес сахарной пудрой.
+
+  - el: κονιάκ
+    article: το
+    ru: коньяк
+    pos: noun
+    irregular: true
+    cases:
+      nom: [το κονιάκ, ~]
+      gen: [του κονιάκ, ~]
+      acc: [το κονιάκ, ~]
+    example: Η συνταγή θέλει λίγο κονιάκ.
+    exampleRu: По рецепту нужно немного коньяка.
+
+  - el: ούζο
+    article: το
+    ru: узо (анисовая водка)
+    pos: noun
+    example: Πίνουμε ούζο με μεζέδες.
+    exampleRu: Мы пьём узо с закусками.
+
+  - el: ρακή
+    article: η
+    ru: ракия
+    pos: noun
+    example: Στην Κρήτη πίνουν ρακή.
+    exampleRu: На Крите пьют ракию.

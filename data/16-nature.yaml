@@ -119,11 +119,20 @@ words:
 
   - el: ποτάμι
     article: το
-    ru: река
+    ru: река (обычное слово, ср. р.)
     pos: noun
-    note: вариант — ο ποταμός
+    note: вариант — ο ποταμός, чаще о больших реках и в географии
     example: Τα παιδιά κολυμπούν στο ποτάμι.
     exampleRu: Дети плавают в реке.
+
+  - el: ποταμός
+    article: ο
+    ru: река (в географии, м. р.)
+    pos: noun
+    lessons: ["3"]
+    note: в разговоре чаще το ποτάμι
+    example: Ο Νέστος είναι ποταμός στην Ελλάδα.
+    exampleRu: Нестос — река в Греции.
 
   - el: δέλτα
     article: το
@@ -385,3 +394,322 @@ words:
       future: [ταΐσω, ταΐσεις, ταΐσει, ταΐσουμε, ταΐσετε, ταΐσουν]
     example: Ταΐζω τη γάτα κάθε πρωί.
     exampleRu: Я кормлю кошку каждое утро.
+
+  - el: θάλασσα
+    article: η
+    ru: море
+    pos: noun
+    cases:
+      gen: [~, των θαλασσών]
+    example: Το σπίτι είναι κοντά στη θάλασσα.
+    exampleRu: Дом рядом с морем.
+
+  - el: βουνό
+    article: το
+    ru: гора
+    pos: noun
+    example: Τον χειμώνα πάμε στο βουνό.
+    exampleRu: Зимой мы ездим в горы.
+
+  - el: νησί
+    article: το
+    ru: остров
+    pos: noun
+    example: Η Κρήτη είναι μεγάλο νησί.
+    exampleRu: Крит — большой остров.
+
+  - el: λίμνη
+    article: η
+    ru: озеро
+    pos: noun
+    example: Η λίμνη είναι πολύ ήσυχη.
+    exampleRu: Озеро очень спокойное.
+
+  - el: δάσος
+    article: το
+    ru: лес
+    pos: noun
+    example: Περπατάμε στο δάσος.
+    exampleRu: Мы гуляем в лесу.
+
+  - el: ουρανός
+    article: ο
+    ru: небо
+    pos: noun
+    example: Ο ουρανός είναι γαλανός.
+    exampleRu: Небо голубое.
+
+  - el: ήλιος
+    article: ο
+    ru: солнце
+    pos: noun
+    example: Σήμερα έχει ήλιο.
+    exampleRu: Сегодня солнечно.
+
+  - el: φεγγάρι
+    article: το
+    ru: луна
+    pos: noun
+    example: Το φεγγάρι είναι γεμάτο απόψε.
+    exampleRu: Сегодня полная луна.
+
+  - el: αστέρι
+    article: το
+    ru: звезда
+    pos: noun
+    example: Τη νύχτα βλέπουμε τα αστέρια.
+    exampleRu: Ночью мы видим звёзды.
+
+  - el: σύννεφο
+    article: το
+    ru: облако
+    pos: noun
+    example: Ο ουρανός έχει σύννεφα.
+    exampleRu: На небе облака.
+
+  - el: αέρας
+    article: ο
+    ru: воздух; ветер
+    pos: noun
+    irregular: true
+    cases:
+      nom: [~, οι αέρηδες]
+      gen: [~, των αέρηδων]
+      acc: [~, τους αέρηδες]
+    forms:
+      plural: αέρηδες
+    example: Φυσάει δυνατός αέρας.
+    exampleRu: Дует сильный ветер.
+
+  - el: γη
+    article: η
+    ru: земля
+    pos: noun
+    number: singular
+    example: Η γη γυρίζει γύρω από τον ήλιο.
+    exampleRu: Земля вращается вокруг солнца.
+
+  - el: ήπειρος
+    article: η
+    ru: материк, континент
+    pos: noun
+    note: с большой буквы η Ήπειρος — Эпир, область Греции
+    example: Η Ασία είναι η πιο μεγάλη ήπειρος.
+    exampleRu: Азия — самый большой материк.
+
+  - el: άμμος
+    article: η
+    ru: песок
+    pos: noun
+    example: "Η άμμος καίει!"
+    exampleRu: "Песок обжигает!"
+
+  - el: βράχος
+    article: ο
+    ru: скала
+    pos: noun
+    example: Κάθομαι πάνω στον βράχο.
+    exampleRu: Я сижу на скале.
+
+  - el: πέτρα
+    article: η
+    ru: камень
+    pos: noun
+    cases:
+      gen: [~, των πετρών]
+    example: Το σπίτι είναι από πέτρα.
+    exampleRu: Дом из камня.
+
+  - el: μάρμαρο
+    article: το
+    ru: мрамор
+    pos: noun
+    example: Το άγαλμα είναι από μάρμαρο.
+    exampleRu: Статуя из мрамора.
+
+  - el: κοχύλι
+    article: το
+    ru: ракушка
+    pos: noun
+    example: Μαζεύω κοχύλια στην παραλία.
+    exampleRu: Я собираю ракушки на пляже.
+
+  - el: σπήλαιο
+    article: το
+    ru: пещера
+    pos: noun
+    example: Το σπήλαιο είναι πολύ παλιό.
+    exampleRu: Пещера очень древняя.
+
+  - el: πηγή
+    article: η
+    ru: источник, родник
+    pos: noun
+    example: Πίνουμε νερό από την πηγή.
+    exampleRu: Мы пьём воду из родника.
+
+  - el: μονοπάτι
+    article: το
+    ru: тропинка
+    pos: noun
+    example: Το μονοπάτι πάει στη θάλασσα.
+    exampleRu: Тропинка ведёт к морю.
+
+  - el: χωματόδρομος
+    article: ο
+    ru: грунтовая дорога
+    pos: noun
+    irregular: true
+    cases:
+      gen: [του χωματόδρομου, των χωματόδρομων]
+      acc: [~, τους χωματόδρομους]
+    example: Ο χωματόδρομος είναι δύσκολος.
+    exampleRu: Грунтовая дорога трудная.
+
+  - el: φουρτούνα
+    article: η
+    ru: буря на море, шторм
+    pos: noun
+    example: Δεν έχει πλοίο, έχει φουρτούνα.
+    exampleRu: Корабля нет, на море шторм.
+
+  - el: θάμνος
+    article: ο
+    ru: куст
+    pos: noun
+    example: Η γάτα είναι πίσω από τον θάμνο.
+    exampleRu: Кошка за кустом.
+
+  - el: μηλιά
+    article: η
+    ru: яблоня
+    pos: noun
+    example: Η μηλιά έχει πολλά μήλα.
+    exampleRu: На яблоне много яблок.
+
+  - el: αμυγδαλιά
+    article: η
+    ru: миндальное дерево
+    pos: noun
+    example: Η αμυγδαλιά ανθίζει τον Φεβρουάριο.
+    exampleRu: Миндаль цветёт в феврале.
+
+  - el: γαρίφαλο
+    article: το
+    ru: гвоздика
+    pos: noun
+    example: Της χάρισε ένα κόκκινο γαρίφαλο.
+    exampleRu: Он подарил ей красную гвоздику.
+
+  - el: βότανο
+    article: το
+    ru: целебная трава
+    pos: noun
+    example: Πίνω τσάι με βότανα.
+    exampleRu: Я пью чай с травами.
+
+  - el: μπουκέτο
+    article: το
+    ru: букет
+    pos: noun
+    example: Ένα μπουκέτο τριαντάφυλλα, παρακαλώ.
+    exampleRu: Букет роз, пожалуйста.
+
+  - el: ανθίζω
+    ru: цвести
+    pos: verb
+    forms:
+      aorist: άνθισα
+    example: Την άνοιξη ανθίζουν τα δέντρα.
+    exampleRu: Весной цветут деревья.
+
+  - el: κυματίζω
+    ru: развеваться
+    pos: verb
+    forms:
+      aorist: κυμάτισα
+    example: Η σημαία κυματίζει στον αέρα.
+    exampleRu: Флаг развевается на ветру.
+
+  - el: χωράφι
+    article: το
+    ru: поле (сельское)
+    pos: noun
+    example: Ο αγρότης είναι στο χωράφι.
+    exampleRu: Фермер в поле.
+
+  - el: χωραφάκι
+    article: το
+    ru: маленькое поле, участок
+    pos: noun
+    example: Έχει ένα χωραφάκι με ελιές.
+    exampleRu: У него небольшой участок с оливами.
+
+  - el: λαχανόκηπος
+    article: ο
+    ru: огород
+    pos: noun
+    irregular: true
+    cases:
+      gen: [του λαχανόκηπου, των λαχανόκηπων]
+      acc: [~, τους λαχανόκηπους]
+    example: Έχουμε ντομάτες στον λαχανόκηπο.
+    exampleRu: У нас в огороде помидоры.
+
+  - el: θερμοκήπιο
+    article: το
+    ru: теплица
+    pos: noun
+    example: Τα αγγούρια είναι από θερμοκήπιο.
+    exampleRu: Огурцы тепличные.
+
+  - el: λίπασμα
+    article: το
+    ru: удобрение
+    pos: noun
+    example: Βάζω λίπασμα στα φυτά.
+    exampleRu: Я удобряю растения.
+
+  - el: πυξίδα
+    article: η
+    ru: компас
+    pos: noun
+    example: Στο βουνό παίρνω πάντα πυξίδα.
+    exampleRu: В горы я всегда беру компас.
+
+  - el: βορράς
+    article: ο
+    ru: север
+    pos: noun
+    number: singular
+    example: Φυσάει από τον βορρά.
+    exampleRu: Дует с севера.
+
+  - el: νότος
+    article: ο
+    ru: юг
+    pos: noun
+    number: singular
+    example: Το σπίτι κοιτάζει στον νότο.
+    exampleRu: Дом смотрит на юг.
+
+  - el: ανατολή
+    article: η
+    ru: восток; восход
+    pos: noun
+    example: Ξυπνάω με την ανατολή του ήλιου.
+    exampleRu: Я просыпаюсь с восходом солнца.
+
+  - el: δύση
+    article: η
+    ru: запад; заход солнца
+    pos: noun
+    example: Η δύση του ήλιου στη Σαντορίνη είναι υπέροχη.
+    exampleRu: Закат на Санторини чудесный.
+
+  - el: καλντέρα
+    article: η
+    ru: кальдера (кратер вулкана)
+    pos: noun
+    example: Το ξενοδοχείο έχει θέα στην καλντέρα.
+    exampleRu: Из отеля вид на кальдеру.
