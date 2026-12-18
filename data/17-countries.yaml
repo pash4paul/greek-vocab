@@ -488,3 +488,19 @@ words:
     pos: noun
     number: singular
     note: "в учебнике написано Λοζάνη, принятое написание — Λωζάνη"
+
+  - el: Μακεδονία
+    article: η
+    ru: Македония (регион Греции)
+    pos: noun
+    number: singular
+    example: Η Θεσσαλονίκη είναι στη Μακεδονία.
+    exampleRu: Салоники находятся в Македонии.
+
+  - el: Φλώρινα
+    article: η
+    ru: Флорина (город в Греции)
+    pos: noun
+    number: singular
+    example: Στη Φλώρινα κάνει πολύ κρύο τον χειμώνα.
+    exampleRu: Во Флорине зимой очень холодно.

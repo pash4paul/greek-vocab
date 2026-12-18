@@ -1,0 +1,95 @@
+topic: Готовка
+lesson: "40"
+
+words:
+  - el: άνηθος
+    article: ο
+    ru: укроп
+    pos: noun
+    number: singular
+    example: Βάζω άνηθο στη σαλάτα.
+    exampleRu: Я кладу укроп в салат.
+
+  - el: δυόσμος
+    article: ο
+    ru: мята
+    pos: noun
+    number: singular
+    example: Ο δυόσμος μυρίζει ωραία.
+    exampleRu: Мята приятно пахнет.
+
+  - el: κρέμα
+    article: η
+    ru: крем
+    pos: noun
+    note: и кулинарный, и косметический
+    example: Η κρέμα θέλει γάλα και αυγά.
+    exampleRu: Для крема нужны молоко и яйца.
+
+  - el: σκελίδα
+    article: η
+    ru: зубок (чеснока)
+    pos: noun
+    example: Βάζω μία σκελίδα σκόρδο.
+    exampleRu: Я кладу один зубок чеснока.
+
+  - el: φλούδα
+    article: η
+    ru: кожура, корка
+    pos: noun
+    example: Τρώω το μήλο με τη φλούδα.
+    exampleRu: Я ем яблоко с кожурой.
+
+  - el: ψιλοκομμένος
+    ru: мелко нарезанный
+    pos: adj
+    example: Θέλουμε ένα ψιλοκομμένο κρεμμύδι.
+    exampleRu: Нам нужна мелко нарезанная луковица.
+
+  - el: αλατίζω
+    ru: солить
+    pos: verb
+    forms:
+      aorist: αλάτισα
+    example: Αλατίζω το φαγητό στο τέλος.
+    exampleRu: Я солю еду в конце.
+
+  - el: λιώνω
+    ru: таять; растапливать
+    pos: verb
+    forms:
+      aorist: έλιωσα
+    example: Λιώνω το βούτυρο σε μια κατσαρόλα.
+    exampleRu: Я растапливаю сливочное масло в кастрюле.
+
+  - el: σουρώνω
+    ru: процеживать, откидывать (макароны)
+    pos: verb
+    forms:
+      aorist: σούρωσα
+    example: Σουρώνω τα μακαρόνια.
+    exampleRu: Я откидываю макароны.
+
+  - el: σφίγγω
+    ru: сжимать, затягивать
+    pos: verb
+    forms:
+      aorist: έσφιξα
+    example: Σφίγγω το λεμόνι με το χέρι.
+    exampleRu: Я сжимаю лимон рукой.
+
+  - el: τρίβω
+    ru: тереть
+    pos: verb
+    forms:
+      aorist: έτριψα
+    example: Τρίβω το τυρί για τα μακαρόνια.
+    exampleRu: Я тру сыр для макарон.
+
+  - el: ζεσταίνω
+    ru: греть, подогревать
+    pos: verb
+    forms:
+      aorist: ζέστανα
+    example: Ζεσταίνω τη σούπα.
+    exampleRu: Я грею суп.

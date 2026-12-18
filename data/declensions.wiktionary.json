@@ -1,6 +1,6 @@
 {
   "source": "el.wiktionary.org",
-  "fetchedWords": 184,
+  "fetchedWords": 224,
   "cells": {
     "fili:noun": {
       "gen": [
@@ -1408,6 +1408,434 @@
       "voc": [
         null,
         "ύλες"
+      ]
+    },
+    "taratsa:noun": {
+      "gen": [
+        null,
+        "των ταρατσών"
+      ]
+    },
+    "omada:noun": {
+      "gen": [
+        null,
+        "των ομάδων"
+      ]
+    },
+    "anakyklosi:noun": {
+      "nom": [
+        null,
+        "οι ανακυκλώσεις"
+      ],
+      "gen": [
+        null,
+        "των ανακυκλώσεων"
+      ],
+      "acc": [
+        null,
+        "τις ανακυκλώσεις"
+      ],
+      "voc": [
+        null,
+        "ανακυκλώσεις"
+      ]
+    },
+    "anakoinosi:noun": {
+      "nom": [
+        null,
+        "οι ανακοινώσεις"
+      ],
+      "gen": [
+        null,
+        "των ανακοινώσεων"
+      ],
+      "acc": [
+        null,
+        "τις ανακοινώσεις"
+      ],
+      "voc": [
+        null,
+        "ανακοινώσεις"
+      ]
+    },
+    "fasaria:noun": {
+      "gen": [
+        null,
+        "των φασαριών"
+      ]
+    },
+    "episkeptis:noun": {
+      "gen": [
+        null,
+        "των επισκεπτών"
+      ]
+    },
+    "kratisi:noun": {
+      "nom": [
+        null,
+        "οι κρατήσεις"
+      ],
+      "gen": [
+        null,
+        "των κρατήσεων"
+      ],
+      "acc": [
+        null,
+        "τις κρατήσεις"
+      ],
+      "voc": [
+        null,
+        "κρατήσεις"
+      ]
+    },
+    "katathesi:noun": {
+      "nom": [
+        null,
+        "οι καταθέσεις"
+      ],
+      "gen": [
+        null,
+        "των καταθέσεων"
+      ],
+      "acc": [
+        null,
+        "τις καταθέσεις"
+      ],
+      "voc": [
+        null,
+        "καταθέσεις"
+      ]
+    },
+    "pelatis:noun": {
+      "gen": [
+        null,
+        "των πελατών"
+      ]
+    },
+    "paraliptis:noun": {
+      "gen": [
+        null,
+        "των παραληπτών"
+      ]
+    },
+    "allilografia:noun": {
+      "gen": [
+        null,
+        "των αλληλογραφιών"
+      ]
+    },
+    "eidopoiisi:noun": {
+      "nom": [
+        null,
+        "οι ειδοποιήσεις"
+      ],
+      "gen": [
+        null,
+        "των ειδοποιήσεων"
+      ],
+      "acc": [
+        null,
+        "τις ειδοποιήσεις"
+      ],
+      "voc": [
+        null,
+        "ειδοποιήσεις"
+      ]
+    },
+    "klisi:noun": {
+      "nom": [
+        null,
+        "οι κλήσεις"
+      ],
+      "gen": [
+        null,
+        "των κλήσεων"
+      ],
+      "acc": [
+        null,
+        "τις κλήσεις"
+      ],
+      "voc": [
+        null,
+        "κλήσεις"
+      ]
+    },
+    "diavasi:noun": {
+      "nom": [
+        null,
+        "οι διαβάσεις"
+      ],
+      "gen": [
+        null,
+        "των διαβάσεων"
+      ],
+      "acc": [
+        null,
+        "τις διαβάσεις"
+      ],
+      "voc": [
+        null,
+        "διαβάσεις"
+      ]
+    },
+    "tachytita:noun": {
+      "gen": [
+        null,
+        "των ταχυτήτων"
+      ]
+    },
+    "venzini:noun": {
+      "nom": [
+        null,
+        "οι βενζίνες"
+      ],
+      "acc": [
+        null,
+        "τις βενζίνες"
+      ],
+      "voc": [
+        null,
+        "βενζίνες"
+      ]
+    },
+    "exetasi:noun": {
+      "nom": [
+        null,
+        "οι εξετάσεις"
+      ],
+      "gen": [
+        null,
+        "των εξετάσεων"
+      ],
+      "acc": [
+        null,
+        "τις εξετάσεις"
+      ],
+      "voc": [
+        null,
+        "εξετάσεις"
+      ]
+    },
+    "krema:noun": {
+      "gen": [
+        null,
+        "των κρεμών"
+      ]
+    },
+    "skelida:noun": {
+      "gen": [
+        null,
+        "των σκελίδων"
+      ]
+    },
+    "floyda:noun": {
+      "gen": [
+        null,
+        "των φλουδών"
+      ]
+    },
+    "analipsi:noun": {
+      "nom": [
+        null,
+        "οι αναλήψεις"
+      ],
+      "gen": [
+        null,
+        "των αναλήψεων"
+      ],
+      "acc": [
+        null,
+        "τις αναλήψεις"
+      ],
+      "voc": [
+        null,
+        "αναλήψεις"
+      ]
+    },
+    "aktinografia:noun": {
+      "gen": [
+        null,
+        "των ακτινογραφιών"
+      ]
+    },
+    "enesi:noun": {
+      "nom": [
+        null,
+        "οι ενέσεις"
+      ],
+      "gen": [
+        null,
+        "των ενέσεων"
+      ],
+      "acc": [
+        null,
+        "τις ενέσεις"
+      ],
+      "voc": [
+        null,
+        "ενέσεις"
+      ]
+    },
+    "ilikia:noun": {
+      "gen": [
+        null,
+        "των ηλικιών"
+      ]
+    },
+    "gonia:noun": {
+      "gen": [
+        null,
+        "των γωνιών"
+      ]
+    },
+    "ergasia:noun": {
+      "gen": [
+        null,
+        "των εργασιών"
+      ]
+    },
+    "adeia:noun": {
+      "gen": [
+        null,
+        "των αδειών"
+      ]
+    },
+    "aitisi:noun": {
+      "nom": [
+        null,
+        "οι αιτήσεις"
+      ],
+      "gen": [
+        null,
+        "των αιτήσεων"
+      ],
+      "acc": [
+        null,
+        "τις αιτήσεις"
+      ],
+      "voc": [
+        null,
+        "αιτήσεις"
+      ]
+    },
+    "proypiresia:noun": {
+      "gen": [
+        null,
+        "των προϋπηρεσιών"
+      ]
+    },
+    "ayxisi:noun": {
+      "nom": [
+        null,
+        "οι αυξήσεις"
+      ],
+      "gen": [
+        null,
+        "των αυξήσεων"
+      ],
+      "acc": [
+        null,
+        "τις αυξήσεις"
+      ],
+      "voc": [
+        null,
+        "αυξήσεις"
+      ]
+    },
+    "yperoria:noun": {
+      "gen": [
+        null,
+        "των υπερωριών"
+      ]
+    },
+    "tilefonitria:noun": {
+      "gen": [
+        null,
+        "των τηλεφωνητριών"
+      ]
+    },
+    "gnosi:noun": {
+      "nom": [
+        null,
+        "οι γνώσεις"
+      ],
+      "gen": [
+        null,
+        "των γνώσεων"
+      ],
+      "acc": [
+        null,
+        "τις γνώσεις"
+      ],
+      "voc": [
+        null,
+        "γνώσεις"
+      ]
+    },
+    "katoikia:noun": {
+      "gen": [
+        null,
+        "των κατοικιών"
+      ]
+    },
+    "aggelia:noun": {
+      "gen": [
+        null,
+        "των αγγελιών"
+      ]
+    },
+    "mesitis:noun": {
+      "gen": [
+        null,
+        "των μεσιτών"
+      ]
+    },
+    "mesitria:noun": {
+      "gen": [
+        null,
+        "των μεσιτριών"
+      ]
+    },
+    "polisi:noun": {
+      "nom": [
+        null,
+        "οι πωλήσεις"
+      ],
+      "gen": [
+        null,
+        "των πωλήσεων"
+      ],
+      "acc": [
+        null,
+        "τις πωλήσεις"
+      ],
+      "voc": [
+        null,
+        "πωλήσεις"
+      ]
+    },
+    "mezoneta:noun": {
+      "gen": [
+        null,
+        "των μεζονετών"
+      ]
+    },
+    "ypostirixi:noun": {
+      "nom": [
+        null,
+        "οι υποστηρίξεις"
+      ],
+      "gen": [
+        null,
+        "των υποστηρίξεων"
+      ],
+      "acc": [
+        null,
+        "τις υποστηρίξεις"
+      ],
+      "voc": [
+        null,
+        "υποστηρίξεις"
       ]
     }
   }
